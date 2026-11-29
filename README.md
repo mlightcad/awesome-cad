@@ -112,6 +112,34 @@ A JavaScript library for **programmatic 2D CAD geometry**.
 -   Perfect for CNC & laser cutting
 -   Strong TypeScript support
 
+#### TrueDraft CAD
+
+<https://github.com/truedraftcad/truedraft-cad>
+
+An open-source (AGPL-3.0) **browser-native 2D architectural floor plan CAD editor** with real-time 3D cutaway rendering, client-side AutoCAD DXF import, and vector blueprint/DXF/OBJ export.
+
+**Key Features**
+
+-   Parametric 2D wall drafting with endpoint/orthogonal snapping, mitered corners, and planar half-edge room detection
+-   Client-side ASCII DXF (R12–R2018) floor plan importer with double-line wall shell collapse
+-   AutoCAD DXF R12 (`AC1009`) writer with standard AIA layers (`A-WALL`, `A-DOOR`, `A-GLAZ`, `A-ELEC`, `A-PLMB`, `A-FURN`, `A-AREA`, `A-ANNO-DIMS`)
+-   True-to-scale vector PDF (`1/4"=1'`, `1/8"=1'`, `1:50`, `1:100`) and triangulated 3D Wavefront `.OBJ` mesh export
+-   Three.js WebGL 3D cutaway and walkthrough viewport, running entirely in-browser with no proprietary desktop CAD required
+
+#### Chamfer
+
+<https://github.com/hasanyahsitr/chamfer>
+
+An open-source millimeter 2D CAD workbench and analytical manufacturing Design Rule Check (DRC) engine that runs client-side in the browser, paired with an optional local Python / Open CASCADE (`build123d`) bridge for 3D B-Rep solid extrusion and MCP automation.
+
+**Key Features**
+
+-   Zero-install browser 2D drafting with AutoCAD-style command line, snapping, and `CONSTRUCTION` layers
+-   Exact analytical DRC (line/arc/circle intersections without chord sampling) and one-click coordinate repair
+-   Lossless ASCII R2010 millimeter DXF import/export and DRC-stamped ISO SVG blueprints
+-   Optional local Python 3.12 + Open CASCADE (`build123d`) bridge for validated `.step` / `.stl` B-Rep solids
+-   Transactional HTTP and `stdio` MCP server (`chamfer-mcp`) for deterministic programmatic CAD
+
 ## 🧩 3D CAD Modelers
 
 ### Desktop 3D CAD
@@ -212,6 +240,21 @@ An open-source **2D drafting and 3D modeling** application built in Rust, with n
 -   Cross-platform desktop (Windows, Linux, macOS) and web (WebAssembly)
 -   Plugin system, headless automation, and MCP endpoint for AI agents
 
+#### FreeShape
+
+<https://github.com/richiewillmott/FreeShape>
+
+An offline, **Onshape-style parametric 3D CAD** application with part modeling, assemblies, 2D drawings, and sheet metal, built in Python on OpenCascade.
+
+**Key Features**
+
+-   B-Rep solid modeling (OpenCascade) with constrained sketches, feature history, variables, and configurations
+-   Assemblies with mates, a standard ISO parts library, interference check, and BOM
+-   2D drawings with associative dimensions; DXF (with native AutoCAD dimensions) and PDF export
+-   Sheet metal with K-factor flat patterns and DXF export for laser cutting
+-   STEP import/export, STL and BREP export; Python plugin API
+-   Cross-platform desktop (Windows, macOS, Linux), GPL-3.0, no account or cloud required
+
 ### Web-Based 3D CAD
 
 #### jsketcher
@@ -240,6 +283,37 @@ A lightweight **web-based 2D/3D CAD editor** focused on sketches and parametric 
 -   Runs fully in the browser
 -   Three.js rendering
 -   Ideal for CAD experimentation
+
+#### SolidCraft
+
+<https://github.com/tangency-labs/solidcraft>  
+Website: <https://solidcraftcad.com>
+
+An open-source **parametric CAD app built in Rust**, running directly in the browser as well as native desktop builds.
+
+**Key Features**
+
+-   Parametric, sketch-based modeling in-browser
+-   Rust-based CAD kernel compiled to WebAssembly
+-   Timeline-based parametric modeling (extrude, revolve, fillet)
+-   One-click native downloads for Windows, Mac, and Linux
+-   Ships an MCP server so AI agents can create, measure, and export models
+
+#### Open Poly
+
+<https://github.com/eitan27/open-poly>  
+Live app: <https://openpoly.dev>
+
+A free, open-source (GPL-3.0) **parametric 3D CAD application that runs entirely in the browser**, pairing the core modeling tools of desktop CAD with a cleaner, simpler workflow. No sign-up or install.
+
+**Key Features**
+
+-   Sketch engine powered by planegcs, the solver behind FreeCAD
+-   Solid modeling: extrude, revolve, sweep, loft, shell, fillet, chamfer, mirror, booleans, patterns, and more
+-   Feature timeline and variables: change a dimension and the whole model updates
+-   STEP and DXF import; STEP and STL export
+-   Documents stay on your machine, with optional Google Drive sync; also works offline
+-   Works with AI agents through a built-in MCP server (when self-hosted)
 
 ## 🧑‍💻 Code-Driven / Scriptable CAD
 
@@ -314,6 +388,33 @@ A Python frontend that generates **OpenSCAD-compatible code**.
 -   Easy integration with Python tooling
 -   Ideal for quick scripting and automation
 
+#### ArchLang
+
+<https://github.com/ChanMeng666/archlang>
+
+Open-source (MIT) **floor plans as code**: a plain-text `.arch` file compiles to dimensioned SVG, DXF, PDF and PNG, with a linter that checks the result.
+
+**Key Features**
+
+-   Deterministic output: the same text gives the same drawing
+-   DXF export with blocks, in millimetres
+-   Checks for doors, reachability, clearances and more, with fix suggestions
+-   CLI, browser playground, VS Code extension and an MCP server
+
+#### hackerscad
+
+<https://github.com/trikko/hackerscad>
+
+A **parametric CAD where the model is code**, written in D and built on OpenCascade. Models are plain scripts with a C-style syntax, familiar to anyone who knows C, Java or JavaScript.
+
+**Key Features**
+
+-   B-Rep modeling via OpenCascade: fillets, chamfers, shells, lofts, patterns and more
+-   Desktop app (Linux, Windows, macOS) with live code editor and 3D view
+-   GUI actions and constrained sketches write code back into the model
+-   STEP / STL / 3MF export and 2D drawings
+-   MCP server: AI agents work in the same window you use, and you can work alongside them
+
 ## 🤖 AI-Assisted Design & Agents
 
 Projects related to **CAD MCP servers, AI agents, agent skills, and harness plugins** have moved to a dedicated list:
@@ -371,6 +472,47 @@ Example projects and demos showcasing the **Gemini CAD viewer**, a WebGL-based 3
 -   WebGL/WebGPU rendering
 -   Includes examples for various CAD formats
 -   Good starting point for integrating web CAD viewers
+
+#### dxf-kit
+
+<https://github.com/arbaev/dxf-kit>
+
+A browser-native **DXF parser + Three.js/WebGL renderer** (MIT) with ready-made Vue, React and Web Component viewers. Everything runs client-side — no upload, no server.
+
+**Key Features**
+
+-   Custom DXF parser (no external parser dependency) + Three.js renderer
+-   22 entity types: lines, arcs, splines, polylines, dimensions, leaders, hatches, blocks, etc.
+-   29 AutoCAD hatch patterns, variable-width polylines, standard arrowheads, linetypes
+-   Drop-in wrappers: `dxf-vuer` (Vue 3), `dxf-react` (React 18+), `dxf-lit` (`<dxf-viewer>` Web Component), or vanilla js
+-   Interactive tools: distance/area/angle measurement, layer panel, entity picking, dark theme
+-   Parser also runs headless in Node.js (`dxf-render/parser`)
+
+#### ViewStep3D
+
+<https://github.com/hanshan0228/viewstep3d>
+
+A free, open-source (MIT) browser-based STEP/STP/STL/OBJ/GLB/3MF/IGES viewer and converter powered by Open CASCADE WebAssembly, with zero server uploads.
+
+**Key Features**
+
+-   Client-side parsing of STEP and other CAD formats — NDA-safe, no account or install
+-   Measure STEP assemblies in mm, with sections, wireframe and triangle counts
+-   Convert STEP to STL/OBJ/GLB locally in the browser
+-   Supports files up to 100 MB
+
+#### dwg.moonforge.tech
+
+<https://github.com/jaaaco/dwg.moonforge.tech>
+
+Free DWG/DXF viewer that keeps the drawing on the reader's device: the file is decoded in the browser tab by GNU LibreDWG compiled to WebAssembly, with no upload, account or install. Built on `cad-simple-viewer` and `libredwg-web`.
+
+**Key Features**
+
+-   DWG and DXF opened entirely client-side
+-   Layer visibility, and measuring that snaps to endpoints, crossings and midpoints
+-   Vector PDF export on A4 to A0 sheets, fitted or at a fixed scale, written without a PDF library
+-   GPL-3.0, English and Polish, deploys as static files
 
 ## 📐 DXF / DWG Parsers & Libraries
 
@@ -483,6 +625,49 @@ A command-line tool for **inspecting and converting native CAD files**, built in
 -   Per-format support-level ladder with documented byte-level format profiles
 -   Rust workspace with reusable crates for embedding native CAD import into applications
 -   Apache 2.0 (code), CC BY 4.0 (docs), cross-platform install (Homebrew, installer scripts, cargo)
+
+#### OpenSKP
+
+<https://github.com/iamahsanmehmood/openskp>
+
+An open-source **reader, writer and converter for SketchUp `.skp` files**, worked out from the files themselves, with no SketchUp install or Trimble SDK.
+
+**Key Features**
+
+-   Reads classic SketchUp files (4 to 2020) and the 2021+ format, and writes new `.skp` files
+-   Converts to glTF/GLB, OBJ, STL, PLY, DXF, IFC4 and ThatOpen Fragments
+-   Libraries for Python, TypeScript, C#/.NET, Dart, C++ and Rust (PyPI, npm, NuGet, pub.dev)
+-   Blender and FreeCAD add-ons for `.skp` import and export
+-   MIT license
+
+#### sw2step
+
+<https://github.com/maodiehaqi/sw2step>
+
+A 100% local, zero-SolidWorks batch converter and pre-flight checker for translating SolidWorks assemblies (`.SLDASM`) and parts (`.SLDPRT`) into exact B-Rep **STEP (AP214)**, 3MF, and STL.
+
+**Key Features**
+
+-   Exact B-Rep STEP (AP214) export for both parts (`.SLDPRT`) and multi-part assemblies (`.SLDASM`) without requiring a local SolidWorks installation (built on SolidSeas)
+-   Also exports tessellated 3MF and binary STL meshes for 3D printing workflows
+-   Pre-flight reference integrity checker (`sw2step check`) that flags missing `.SLDPRT` files before conversion
+-   Direct folder and Pack-and-Go `.zip` batch conversion with Zip Slip protection and automatic duplicate-copy filtering
+-   Exports Excel-friendly BOM `.csv` and geometry quality reports (closed solids, face counts, max deviation)
+-   Apache 2.0 license; cross-platform Python CLI, loopback-only (`127.0.0.1`) bilingual Web UI, and standalone Windows `.exe`
+
+#### mesh2cad
+
+<https://github.com/emirmrkaljevic/mesh2cad>
+
+A Python CLI and MCP server that converts an STL mesh of a simple mechanical part into an exact STEP solid plus an editable CadQuery, OpenSCAD, or FreeCAD script with named dimensions.
+
+**Key Features**
+
+-   Fits planes, cylinders, holes, bosses, fillets, and L-brackets from a mesh and writes STEP
+-   Emits parametric CadQuery, OpenSCAD, and FreeCAD scripts you can edit with one number
+-   Self-check gate reports deviation and volume error, and refuses a script when the fit is not good enough
+-   MCP server (`mesh2cad mcp`) plus a CLI (`convert`, `params`, `edit`)
+-   MIT license, published on PyPI as `mesh2cad`
 
 ## 🧰 CAD Libraries & Kernels
 
@@ -597,6 +782,21 @@ An open-source **B-Rep modeling kernel in Rust, benchmarked against Parasolid**,
 -   Parasolid XT import and STEP (planar AP203) support
 -   Verifier-first development with validity checkers and OCCT differential testing
 -   Pre-alpha status, Apache-2.0
+
+#### Arris
+
+<https://github.com/arris-labs/arris>
+
+A **B-Rep geometry kernel written from scratch in pure Rust** (MIT OR Apache-2.0), with a Python package, for code-CAD scripts, AI agents and CAE pipelines.
+
+**Key Features**
+
+-   Analytic and NURBS geometry; every vertex, edge and face carries its own tolerance
+-   Booleans, fillet and chamfer (including free-form faces), shell, sweep and loft
+-   Every operation returns provenance: the faces, edges and vertices it generated, modified and deleted
+-   STEP reader (with repair of small gaps and reversed faces, assemblies) and AP214 export
+-   Deterministic output, tested against Open CASCADE used as an oracle, including byte-identical bodies on `wasm32`
+-   Python modelling layer (`arris.build`) for scripting; `pip install arris`
 
 ### Constraint Solvers
 
@@ -768,6 +968,45 @@ An electronics CAD and prototyping tool.
 -   Schematic + PCB + breadboard views
 -   Maker-friendly
 -   Open hardware ecosystem
+
+#### ModelViewer
+
+<https://github.com/sharjith/ModelViewer-Qt>
+
+A free **3D CAD and mesh viewer** with analysis tools (a viewer, not a modeller), written in C++ and Qt 6.
+
+**Key Features**
+
+-   Opens STEP, IGES, BREP, glTF, OBJ, IFC, DXF and more, with true B-Rep edges (OpenCASCADE)
+-   Ray tracing on the CPU or an NVIDIA GPU, with denoising
+-   Measurement, annotation, section and exploded views, PDF reports
+-   Mesh repair, shrink wrap, subdivision and surface analysis (CGAL)
+-   Simulation-result viewer for VTK, CalculiX, Exodus, CGNS, MED and OpenFOAM data
+
+#### caddiff
+
+<https://github.com/angel291592/caddiff>
+
+A command-line tool that compares two STEP assemblies and reports what changed, with both a visual diff and a machine-readable change list. Reads exported STEP files only and runs headless.
+
+**Key Features**
+
+-   Visual diff image with the changed geometry highlighted
+-   Machine-readable change list (`diff_manifest.json`) and exit codes for CI
+-   Headless container image; Apache-2.0
+
+#### Kenzap Nesting
+
+<https://github.com/kenzap/nesting-app>
+
+An open-source (Apache-2.0) desktop app for **2D nesting of DXF parts** on sheets and strips.
+
+**Key Features**
+
+-   DXF in / DXF out with preserved layers
+-   Live preview while nesting runs
+-   Common-line cutting and engraving layers
+-   Built for CNC, laser and plasma
 
 ## 📊 CAD Datasets
 

@@ -112,6 +112,20 @@ A JavaScript library for **programmatic 2D CAD geometry**.
 -   Perfect for CNC & laser cutting
 -   Strong TypeScript support
 
+#### TrueDraft CAD
+
+<https://github.com/truedraftcad/truedraft-cad>
+
+An open-source (AGPL-3.0) **browser-native 2D architectural floor plan CAD editor** with real-time 3D cutaway rendering, client-side AutoCAD DXF import, and vector blueprint/DXF/OBJ export.
+
+**Key Features**
+
+-   Parametric 2D wall drafting with endpoint/orthogonal snapping, mitered corners, and planar half-edge room detection
+-   Client-side ASCII DXF (R12–R2018) floor plan importer with double-line wall shell collapse
+-   AutoCAD DXF R12 (`AC1009`) writer with standard AIA layers (`A-WALL`, `A-DOOR`, `A-GLAZ`, `A-ELEC`, `A-PLMB`, `A-FURN`, `A-AREA`, `A-ANNO-DIMS`)
+-   True-to-scale vector PDF (`1/4"=1'`, `1/8"=1'`, `1:50`, `1:100`) and triangulated 3D Wavefront `.OBJ` mesh export
+-   Three.js WebGL 3D cutaway and walkthrough viewport (runs entirely in-browser with no proprietary desktop CAD required)
+
 ## 🧩 3D CAD Modelers
 
 ### Desktop 3D CAD

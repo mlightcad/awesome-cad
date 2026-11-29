@@ -83,6 +83,20 @@ An open-source **clean-room reimplementation of Autodesk AutoCAD** in pure Rust,
 -   Cross-platform desktop (macOS, Windows, Linux, FreeBSD) and web (WebAssembly)
 -   Agent-friendly: MCP server, JSON control channel, and CLI for automation
 
+#### Zephyr
+
+<https://github.com/joseph-montanez/zephyr>
+
+A fast, free, open-source (GPL-3.0) **2D CAD application** written in Swift as a modern AutoCAD LT alternative for desktop, aimed at architectural plans, utility as-builts, shop drawings, and field markups.
+
+**Key Features**
+
+-   Native DXF read/write, with DWG support via an integrated ODA CLI
+-   PDF import/export
+-   AutoLISP support
+-   Multi-window / multi-view drafting
+-   ShapeFont support, themes, and pressure-sensitive pen input via `PENSTYLE`
+
 ### Web-Based 2D CAD
 
 #### MLightCAD CAD Editor
@@ -254,6 +268,22 @@ An offline, **Onshape-style parametric 3D CAD** application with part modeling, 
 -   Sheet metal with K-factor flat patterns and DXF export for laser cutting
 -   STEP import/export, STL and BREP export; Python plugin API
 -   Cross-platform desktop (Windows, macOS, Linux), GPL-3.0, no account or cloud required
+
+#### SALOME Platform
+
+<https://github.com/SalomePlatform/SALOME>  
+Website: <https://www.salome-platform.org/>
+
+A long-standing open-source (LGPL-2.1) **CAD/CAE platform built on OpenCASCADE**, predating FreeCAD, with both history-based (SHAPER) and non-history (GEOM) CAD modeling workbenches plus a powerful meshing suite.
+
+**Key Features**
+
+-   Two CAD workbenches: SHAPER (history-based parametric) and GEOM (non-history modeling)
+-   Geometry kernel based on OpenCASCADE, with STEP/IGES import and export
+-   Advanced meshing (SMESH) with hexahedral, tetrahedral, and NETGEN/Gmsh plugins
+-   ParaView-based post-processing (PARAVIS) and MED field handling
+-   Python scripting and a CORBA-based module architecture
+-   Cross-platform desktop (Linux, Windows); LGPL-2.1
 
 ### Web-Based 3D CAD
 

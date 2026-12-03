@@ -285,6 +285,21 @@ A long-standing open-source (LGPL-2.1) **CAD/CAE platform built on OpenCASCADE**
 -   Python scripting and a CORBA-based module architecture
 -   Cross-platform desktop (Linux, Windows); LGPL-2.1
 
+#### yacr
+
+<https://github.com/zenglanmu/yacr>
+
+An open-source (AGPL-3.0) **cross-platform CAD application written in Rust**: a Rust core owns documents, geometry, commands and wgpu rendering, while a Tauri/WebView UI built from a single React tree runs on Linux, Windows, macOS, Android and the web.
+
+**Key Features**
+
+-   Multi-format: DWG, DXF (ASCII and binary) and DGN V7/V8 open as editable CAD data; STEP, IFC, Revit, SketchUp, OBJ/STL/PLY/OFF and glTF/GLB import for 3D display and picking
+-   Four application domains — 2D drafting, BIM, concept modelling and mechanical design — stored as a document property and sharing one React tree and one `cad-db`
+-   wgpu 3D viewport with orbit, standard views, orthographic/perspective projection, plus exact-kernel primitives and UNION/SUBTRACT/INTERSECT booleans
+-   Rust core + WebView architecture: the native session owns the document and renders below a transparent WebView on Wayland, Windows, macOS and Android; a wasm session takes over on X11 and the web, with no second document state
+-   Plugin-friendly UI: a declarative `@yacr/plugin-api` registers UI contributions and routes commands through the shared command layer; a Tianzheng (天正) plugin ships in the bundle as a working example
+-   Incremental performance: `ChangeSet`-driven invalidation, block-level frustum culling, hard scene budgets that fail explicitly, and compressed-byte raw-copy saves; a ~725K-entity DWG opens and displays
+
 ### Web-Based 3D CAD
 
 #### jsketcher

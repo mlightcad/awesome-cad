@@ -317,7 +317,7 @@ A lightweight **web-based 2D/3D CAD editor** focused on sketches and parametric 
 #### SolidCraft
 
 <https://github.com/tangency-labs/solidcraft>  
-Website: <https://solidcraftcad.com>
+Website: <https://solidcraft.io>
 
 An open-source **parametric CAD app built in Rust**, running directly in the browser as well as native desktop builds.
 

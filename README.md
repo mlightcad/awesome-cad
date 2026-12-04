@@ -544,6 +544,20 @@ Free DWG/DXF viewer that keeps the drawing on the reader's device: the file is d
 -   Vector PDF export on A4 to A0 sheets, fitted or at a fixed scale, written without a PDF library
 -   GPL-3.0, English and Polish, deploys as static files
 
+#### Flyfish CAD Viewer
+
+<https://github.com/flyfish-dev/cad-viewer>
+
+A browser-side viewer for DWG, DXF, DWF, DWFx and XPS drawings. DWG is parsed by LibreDWG WebAssembly in a Web Worker, and files are read locally without uploading them to a server. Licensed AGPL-3.0-only.
+
+**Key Features**
+
+-   DWG, DXF, DWF, DWFx and XPS loaders; DWF/DWFx/XPS are rendered by the separate `dwf-viewer` package
+-   DWG parsing through `@mlightcad/libredwg-web` (LibreDWG WASM) in a Web Worker, so pan and zoom stay responsive while loading
+-   Retained WebGL renderer with spatial indexing and viewport culling, plus a Canvas2D fallback
+-   External SHX reference handling, and bill-of-materials extraction from block attributes and tables with CSV/JSON export
+-   Published on npm as `@flyfish-dev/cad-viewer`; AGPL-3.0-only, so check the license before using it in a product
+
 ## 📐 DXF / DWG Parsers & Libraries
 
 #### LibreDWG

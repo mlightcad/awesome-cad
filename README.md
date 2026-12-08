@@ -99,9 +99,9 @@ A fast, free, open-source (GPL-3.0) **2D CAD application** written in Swift as a
 
 ### Web-Based 2D CAD
 
-#### MLightCAD CAD Editor [![GitHub Stars](https://img.shields.io/github/stars/mlightcad/cad-viewer?style=social)](https://github.com/mlightcad/cad-viewer)
+#### MLightCAD CAD Editor [![GitHub Stars](https://img.shields.io/github/stars/mlightcad/mlightcad?style=social)](https://github.com/mlightcad/mlightcad)
 
-<https://github.com/mlightcad/cad-viewer>
+<https://github.com/mlightcad/mlightcad>
 
 A modern **browser-native CAD viewer** that parses DXF/DWG directly on the client.
 

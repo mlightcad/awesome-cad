@@ -391,9 +391,9 @@ A JavaScript library for **browser-native, code-driven 3D CAD modeling** built o
 -   STEP export, fillets, chamfers, and other industrial-grade kernel features
 -   Modern JavaScript ecosystem, integrates with existing web tooling
 
-#### Manifold [![GitHub Stars](https://img.shields.io/github/stars/azrecol/manifold?style=social)](https://github.com/azrecol/manifold)
+#### Manifold [![GitHub Stars](https://img.shields.io/github/stars/elalish/manifold?style=social)](https://github.com/elalish/manifold)
 
-<https://github.com/azrecol/manifold>
+<https://github.com/elalish/manifold>
 
 A fast and robust **mesh geometry library** supporting CSG and implicit (SDF) operations.
 
@@ -453,9 +453,9 @@ Projects related to **CAD MCP servers, AI agents, agent skills, and harness plug
 
 ## 🌐 Web-Based CAD / DXF Viewers
 
-#### MLightCAD CAD Viewer [![GitHub Stars](https://img.shields.io/github/stars/mlightcad/cad-viewer?style=social)](https://github.com/mlightcad/cad-viewer)
+#### MLightCAD CAD Viewer [![GitHub Stars](https://img.shields.io/github/stars/mlightcad/mlightcad?style=social)](https://github.com/mlightcad/mlightcad)
 
-<https://github.com/mlightcad/cad-viewer>
+<https://github.com/mlightcad/mlightcad>
 
 High-performance CAD viewer focused on correctness and scale.
 
@@ -588,18 +588,6 @@ A .NET library for reading, writing, and manipulating DXF and DWG files without 
 -   Fine-grained control over geometry and document data
 -   No AutoCAD dependency
 -   Open-source (MIT license), suitable for automation and CAD tooling
-
-#### dxflib [![GitHub Stars](https://img.shields.io/github/stars/LibreCAD/dxflib?style=social)](https://github.com/LibreCAD/dxflib)
-
-<https://github.com/LibreCAD/dxflib>
-
-A widely used C++ DXF parsing library.
-
-**Key Features**
-
--   Accurate DXF spec support
--   Mature & battle-tested
--   Used by LibreCAD
 
 #### libdxfrw [![GitHub Stars](https://img.shields.io/github/stars/LibreCAD/libdxfrw?style=social)](https://github.com/LibreCAD/libdxfrw)
 

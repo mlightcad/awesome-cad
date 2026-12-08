@@ -154,6 +154,19 @@ An open-source millimeter 2D CAD workbench and analytical manufacturing Design R
 -   Optional local Python 3.12 + Open CASCADE (`build123d`) bridge for validated `.step` / `.stl` B-Rep solids
 -   Transactional HTTP and `stdio` MCP server (`chamfer-mcp`) for deterministic programmatic CAD
 
+#### DWG Plotter [![GitHub Stars](https://img.shields.io/github/stars/Anderton722/dwgplotter?style=social)](https://github.com/Anderton722/dwgplotter)
+
+<https://github.com/Anderton722/dwgplotter>
+
+A free, open-source (GPL-3.0) DWG/DXF viewer and plotter that runs entirely client-side in the browser, using LibreDWG compiled to WebAssembly, so drawings are never uploaded. Live at <https://dwgplotter.com/>.
+
+**Key Features**
+
+-   Opens DWG (R14 to 2018+) and DXF files with no install or account
+-   Plots each layout at its real sheet size with lineweights to vector PDF, in colour or black and white
+-   PNG/JPG export, layer on/off and a snapping measure tool
+-   DWG version checker
+
 ## 🧩 3D CAD Modelers
 
 ### Desktop 3D CAD

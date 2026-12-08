@@ -687,6 +687,20 @@ A Python CLI and MCP server that converts an STL mesh of a simple mechanical par
 -   MCP server (`mesh2cad mcp`) plus a CLI (`convert`, `params`, `edit`)
 -   MIT license, published on PyPI as `mesh2cad`
 
+#### @flatsolid/svg-to-mesh [![GitHub Stars](https://img.shields.io/github/stars/FlatSolid/svg-to-mesh?style=social)](https://github.com/FlatSolid/svg-to-mesh)
+
+<https://github.com/FlatSolid/svg-to-mesh>
+
+An MIT-licensed TypeScript engine for converting 2D SVG paths into verified watertight Binary STL and multicolor 3MF meshes in browsers and Node.js without external CAD software.
+
+**Key Features**
+
+-   1-micron integer Clipper2 boolean normalization for `evenodd`/`nonzero` winding rules, strokes, and `<clipPath>`
+-   Watertight 2.5D manifold extrusion with self-intersection-checked bevels, backing plates, and Z=0 mm alignment
+-   Multicolor 3MF Core 1.2.3 export (raised-relief and flush face-down PEI modes) for Bambu Studio and PrusaSlicer
+-   Built-in half-edge topology verification (0 open/non-manifold edges) and printability preflight checks
+-   Zero local CAD dependency; runs in Node.js (built-in SVG DOM fallback) and browsers (MIT license, published on npm)
+
 ## 🧰 CAD Libraries & Kernels
 
 ### Geometry & Modeling Kernels

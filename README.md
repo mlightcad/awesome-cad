@@ -42,7 +42,7 @@ Inspired by the *awesome-list* philosophy.
 
 ### Desktop 2D CAD
 
-#### LibreCAD
+#### LibreCAD [![GitHub Stars](https://img.shields.io/github/stars/LibreCAD/LibreCAD?style=social)](https://github.com/LibreCAD/LibreCAD)
 
 <https://github.com/LibreCAD/LibreCAD>
 
@@ -55,7 +55,7 @@ A mature, free 2D CAD application focused on DXF drafting.
 -   Cross-platform (Qt)
 -   AutoCAD LT–style workflow
 
-#### QCAD Community Edition
+#### QCAD Community Edition [![GitHub Stars](https://img.shields.io/github/stars/qcad/qcad?style=social)](https://github.com/qcad/qcad)
 
 <https://github.com/qcad/qcad>
 
@@ -68,7 +68,7 @@ Professional-grade 2D drafting software with a long development history.
 -   Clean UI and stable core
 -   Widely used in industry
 
-#### CADCraft
+#### CADCraft [![GitHub Stars](https://img.shields.io/github/stars/storytold/cadcraft?style=social)](https://github.com/storytold/cadcraft)
 
 <https://github.com/storytold/cadcraft>
 
@@ -83,7 +83,7 @@ An open-source **clean-room reimplementation of Autodesk AutoCAD** in pure Rust,
 -   Cross-platform desktop (macOS, Windows, Linux, FreeBSD) and web (WebAssembly)
 -   Agent-friendly: MCP server, JSON control channel, and CLI for automation
 
-#### Zephyr
+#### Zephyr [![GitHub Stars](https://img.shields.io/github/stars/joseph-montanez/zephyr?style=social)](https://github.com/joseph-montanez/zephyr)
 
 <https://github.com/joseph-montanez/zephyr>
 
@@ -99,7 +99,7 @@ A fast, free, open-source (GPL-3.0) **2D CAD application** written in Swift as a
 
 ### Web-Based 2D CAD
 
-#### MLightCAD CAD Editor
+#### MLightCAD CAD Editor [![GitHub Stars](https://img.shields.io/github/stars/mlightcad/cad-viewer?style=social)](https://github.com/mlightcad/cad-viewer)
 
 <https://github.com/mlightcad/cad-viewer>
 
@@ -113,7 +113,7 @@ A modern **browser-native CAD viewer** that parses DXF/DWG directly on the clien
 -   WebGL / Three.js based
 -   Privacy-first architecture
 
-#### Maker.js
+#### Maker.js [![GitHub Stars](https://img.shields.io/github/stars/microsoft/maker.js?style=social)](https://github.com/microsoft/maker.js)
 
 <https://github.com/microsoft/maker.js>
 
@@ -126,7 +126,7 @@ A JavaScript library for **programmatic 2D CAD geometry**.
 -   Perfect for CNC & laser cutting
 -   Strong TypeScript support
 
-#### TrueDraft CAD
+#### TrueDraft CAD [![GitHub Stars](https://img.shields.io/github/stars/truedraftcad/truedraft-cad?style=social)](https://github.com/truedraftcad/truedraft-cad)
 
 <https://github.com/truedraftcad/truedraft-cad>
 
@@ -140,7 +140,7 @@ An open-source (AGPL-3.0) **browser-native 2D architectural floor plan CAD edito
 -   True-to-scale vector PDF (`1/4"=1'`, `1/8"=1'`, `1:50`, `1:100`) and triangulated 3D Wavefront `.OBJ` mesh export
 -   Three.js WebGL 3D cutaway and walkthrough viewport, running entirely in-browser with no proprietary desktop CAD required
 
-#### Chamfer
+#### Chamfer [![GitHub Stars](https://img.shields.io/github/stars/hasanyahsitr/chamfer?style=social)](https://github.com/hasanyahsitr/chamfer)
 
 <https://github.com/hasanyahsitr/chamfer>
 
@@ -158,7 +158,7 @@ An open-source millimeter 2D CAD workbench and analytical manufacturing Design R
 
 ### Desktop 3D CAD
 
-#### FreeCAD
+#### FreeCAD [![GitHub Stars](https://img.shields.io/github/stars/FreeCAD/FreeCAD?style=social)](https://github.com/FreeCAD/FreeCAD)
 
 <https://github.com/FreeCAD/FreeCAD>
 
@@ -171,7 +171,7 @@ A full-featured **parametric 3D CAD system** for engineering and design.
 -   Assemblies, FEM, CAM, TechDraw
 -   Massive plugin ecosystem
 
-#### Blender
+#### Blender [![GitHub Stars](https://img.shields.io/github/stars/blender/blender?style=social)](https://github.com/blender/blender)
 
 <https://github.com/blender/blender>
 
@@ -184,7 +184,7 @@ A world-class **mesh-based 3D creation suite** (not B-Rep CAD).
 -   Python scripting
 -   Industry standard for mesh workflows
 
-#### OpenSCAD
+#### OpenSCAD [![GitHub Stars](https://img.shields.io/github/stars/openscad/openscad?style=social)](https://github.com/openscad/openscad)
 
 <https://github.com/openscad/openscad>
 
@@ -197,7 +197,7 @@ A script-based solid modeling tool emphasizing precision and reproducibility.
 -   Excellent for 3D printing
 -   Deterministic CAD output
 
-#### build123d
+#### build123d [![GitHub Stars](https://img.shields.io/github/stars/gumyr/build123d?style=social)](https://github.com/gumyr/build123d)
 
 <https://github.com/gumyr/build123d>
 
@@ -210,7 +210,7 @@ A modern **Pythonic parametric CAD framework** built on OpenCascade.
 -   B-Rep modeling
 -   Ideal for automation & pipelines
 
-#### cadquery-editor
+#### cadquery-editor [![GitHub Stars](https://img.shields.io/github/stars/CadQuery/CQ-editor?style=social)](https://github.com/CadQuery/CQ-editor)
 
 <https://github.com/CadQuery/CQ-editor>
 
@@ -224,7 +224,7 @@ A desktop IDE for **script-driven parametric 3D CAD** based on CadQuery and Open
 -   Interactive 3D preview
 -   Popular in engineering automation and design pipelines
 
-#### SolveSpace
+#### SolveSpace [![GitHub Stars](https://img.shields.io/github/stars/solvespace/solvespace?style=social)](https://github.com/solvespace/solvespace)
 
 <https://github.com/solvespace/solvespace>
 
@@ -239,7 +239,7 @@ A lightweight **constraint-based parametric 2D/3D CAD system** focused on precis
 -   Popular for mechanical sketches, linkages, and educational use
 -   Fully open-source and self-contained
 
-#### OpenCAD Studio
+#### OpenCAD Studio [![GitHub Stars](https://img.shields.io/github/stars/HakanSeven12/OpenCADStudio?style=social)](https://github.com/HakanSeven12/OpenCADStudio)
 
 <https://github.com/HakanSeven12/OpenCADStudio>
 
@@ -254,7 +254,7 @@ An open-source **2D drafting and 3D modeling** application built in Rust, with n
 -   Cross-platform desktop (Windows, Linux, macOS) and web (WebAssembly)
 -   Plugin system, headless automation, and MCP endpoint for AI agents
 
-#### FreeShape
+#### FreeShape [![GitHub Stars](https://img.shields.io/github/stars/richiewillmott/FreeShape?style=social)](https://github.com/richiewillmott/FreeShape)
 
 <https://github.com/richiewillmott/FreeShape>
 
@@ -269,7 +269,7 @@ An offline, **Onshape-style parametric 3D CAD** application with part modeling, 
 -   STEP import/export, STL and BREP export; Python plugin API
 -   Cross-platform desktop (Windows, macOS, Linux), GPL-3.0, no account or cloud required
 
-#### SALOME Platform
+#### SALOME Platform [![GitHub Stars](https://img.shields.io/github/stars/SalomePlatform/SALOME?style=social)](https://github.com/SalomePlatform/SALOME)
 
 <https://github.com/SalomePlatform/SALOME>  
 Website: <https://www.salome-platform.org/>
@@ -287,7 +287,7 @@ A long-standing open-source (LGPL-2.1) **CAD/CAE platform built on OpenCASCADE**
 
 ### Web-Based 3D CAD
 
-#### jsketcher
+#### jsketcher [![GitHub Stars](https://img.shields.io/github/stars/xibyte/jsketcher?style=social)](https://github.com/xibyte/jsketcher)
 
 <https://github.com/xibyte/jsketcher>
 
@@ -300,7 +300,7 @@ A **parametric, sketch-based CAD system running in the browser**.
 -   Browser-native CAD kernel
 -   One of the most advanced web CAD projects
 
-#### chili3d
+#### chili3d [![GitHub Stars](https://img.shields.io/github/stars/xiangechen/chili3d?style=social)](https://github.com/xiangechen/chili3d)
 
 <https://github.com/xiangechen/chili3d>
 
@@ -314,7 +314,7 @@ A lightweight **web-based 2D/3D CAD editor** focused on sketches and parametric 
 -   Three.js rendering
 -   Ideal for CAD experimentation
 
-#### SolidCraft
+#### SolidCraft [![GitHub Stars](https://img.shields.io/github/stars/tangency-labs/solidcraft?style=social)](https://github.com/tangency-labs/solidcraft)
 
 <https://github.com/tangency-labs/solidcraft>  
 Website: <https://solidcraftcad.com>
@@ -329,7 +329,7 @@ An open-source **parametric CAD app built in Rust**, running directly in the bro
 -   One-click native downloads for Windows, Mac, and Linux
 -   Ships an MCP server so AI agents can create, measure, and export models
 
-#### Open Poly
+#### Open Poly [![GitHub Stars](https://img.shields.io/github/stars/eitan27/open-poly?style=social)](https://github.com/eitan27/open-poly)
 
 <https://github.com/eitan27/open-poly>  
 Live app: <https://openpoly.dev>
@@ -349,7 +349,7 @@ A free, open-source (GPL-3.0) **parametric 3D CAD application that runs entirely
 
 Design CAD models using **code instead of GUI interactions** — ideal for **reproducible, parametric, automated, and version-controlled** workflows.
 
-#### CadQuery
+#### CadQuery [![GitHub Stars](https://img.shields.io/github/stars/CadQuery/cadquery?style=social)](https://github.com/CadQuery/cadquery)
 
 <https://github.com/CadQuery/cadquery>
 
@@ -363,7 +363,7 @@ A Python library for **parametric, script-based CAD modeling** built on OpenCasc
 -   Widely used in engineering automation
 -   Strong ecosystem (CQ-editor, exporters)
 
-#### OpenJSCAD
+#### OpenJSCAD [![GitHub Stars](https://img.shields.io/github/stars/jscad/OpenJSCAD.org?style=social)](https://github.com/jscad/OpenJSCAD.org)
 
 <https://github.com/jscad/OpenJSCAD.org>
 
@@ -377,7 +377,7 @@ A JavaScript-based CAD system for **scriptable solid modeling** in the browser a
 -   STL / AMF / 3MF export
 -   Popular in maker and web CAD communities
 
-#### replicad
+#### replicad [![GitHub Stars](https://img.shields.io/github/stars/sgenoud/replicad?style=social)](https://github.com/sgenoud/replicad)
 
 <https://github.com/sgenoud/replicad>
 
@@ -391,7 +391,7 @@ A JavaScript library for **browser-native, code-driven 3D CAD modeling** built o
 -   STEP export, fillets, chamfers, and other industrial-grade kernel features
 -   Modern JavaScript ecosystem, integrates with existing web tooling
 
-#### Manifold
+#### Manifold [![GitHub Stars](https://img.shields.io/github/stars/azrecol/manifold?style=social)](https://github.com/azrecol/manifold)
 
 <https://github.com/azrecol/manifold>
 
@@ -405,7 +405,7 @@ A fast and robust **mesh geometry library** supporting CSG and implicit (SDF) op
 -   Used internally by OpenSCAD
 -   Suitable for CAD → mesh pipelines
 
-#### SolidPython
+#### SolidPython [![GitHub Stars](https://img.shields.io/github/stars/SolidCode/SolidPython?style=social)](https://github.com/SolidCode/SolidPython)
 
 <https://github.com/SolidCode/SolidPython>
 
@@ -418,7 +418,7 @@ A Python frontend that generates **OpenSCAD-compatible code**.
 -   Easy integration with Python tooling
 -   Ideal for quick scripting and automation
 
-#### ArchLang
+#### ArchLang [![GitHub Stars](https://img.shields.io/github/stars/ChanMeng666/archlang?style=social)](https://github.com/ChanMeng666/archlang)
 
 <https://github.com/ChanMeng666/archlang>
 
@@ -431,7 +431,7 @@ Open-source (MIT) **floor plans as code**: a plain-text `.arch` file compiles to
 -   Checks for doors, reachability, clearances and more, with fix suggestions
 -   CLI, browser playground, VS Code extension and an MCP server
 
-#### hackerscad
+#### hackerscad [![GitHub Stars](https://img.shields.io/github/stars/trikko/hackerscad?style=social)](https://github.com/trikko/hackerscad)
 
 <https://github.com/trikko/hackerscad>
 
@@ -453,7 +453,7 @@ Projects related to **CAD MCP servers, AI agents, agent skills, and harness plug
 
 ## 🌐 Web-Based CAD / DXF Viewers
 
-#### MLightCAD CAD Viewer
+#### MLightCAD CAD Viewer [![GitHub Stars](https://img.shields.io/github/stars/mlightcad/cad-viewer?style=social)](https://github.com/mlightcad/cad-viewer)
 
 <https://github.com/mlightcad/cad-viewer>
 
@@ -466,7 +466,7 @@ High-performance CAD viewer focused on correctness and scale.
 -   Layer control & snapping
 -   No server dependency
 
-#### dxf-viewer
+#### dxf-viewer [![GitHub Stars](https://img.shields.io/github/stars/vagran/dxf-viewer?style=social)](https://github.com/vagran/dxf-viewer)
 
 <https://github.com/vagran/dxf-viewer>
 
@@ -478,7 +478,7 @@ A minimal DXF viewer for quick embedding.
 -   Canvas-based rendering
 -   Simple DXF support
 
-#### three-dxf
+#### three-dxf [![GitHub Stars](https://img.shields.io/github/stars/gdsestimating/three-dxf?style=social)](https://github.com/gdsestimating/three-dxf)
 
 <https://github.com/gdsestimating/three-dxf>
 
@@ -490,7 +490,7 @@ DXF loader for Three.js scenes.
 -   WebGL-friendly
 -   Easy integration with 3D viewers
 
-#### gemini-viewer-examples
+#### gemini-viewer-examples [![GitHub Stars](https://img.shields.io/github/stars/pattern-x/gemini-viewer-examples?style=social)](https://github.com/pattern-x/gemini-viewer-examples)
 
 <https://github.com/pattern-x/gemini-viewer-examples>
 
@@ -503,7 +503,7 @@ Example projects and demos showcasing the **Gemini CAD viewer**, a WebGL-based 3
 -   Includes examples for various CAD formats
 -   Good starting point for integrating web CAD viewers
 
-#### dxf-kit
+#### dxf-kit [![GitHub Stars](https://img.shields.io/github/stars/arbaev/dxf-kit?style=social)](https://github.com/arbaev/dxf-kit)
 
 <https://github.com/arbaev/dxf-kit>
 
@@ -518,7 +518,7 @@ A browser-native **DXF parser + Three.js/WebGL renderer** (MIT) with ready-made 
 -   Interactive tools: distance/area/angle measurement, layer panel, entity picking, dark theme
 -   Parser also runs headless in Node.js (`dxf-render/parser`)
 
-#### ViewStep3D
+#### ViewStep3D [![GitHub Stars](https://img.shields.io/github/stars/hanshan0228/viewstep3d?style=social)](https://github.com/hanshan0228/viewstep3d)
 
 <https://github.com/hanshan0228/viewstep3d>
 
@@ -531,7 +531,7 @@ A free, open-source (MIT) browser-based STEP/STP/STL/OBJ/GLB/3MF/IGES viewer and
 -   Convert STEP to STL/OBJ/GLB locally in the browser
 -   Supports files up to 100 MB
 
-#### dwg.moonforge.tech
+#### dwg.moonforge.tech [![GitHub Stars](https://img.shields.io/github/stars/jaaaco/dwg.moonforge.tech?style=social)](https://github.com/jaaaco/dwg.moonforge.tech)
 
 <https://github.com/jaaaco/dwg.moonforge.tech>
 
@@ -546,7 +546,7 @@ Free DWG/DXF viewer that keeps the drawing on the reader's device: the file is d
 
 ## 📐 DXF / DWG Parsers & Libraries
 
-#### LibreDWG
+#### LibreDWG [![GitHub Stars](https://img.shields.io/github/stars/LibreDWG/libredwg?style=social)](https://github.com/LibreDWG/libredwg)
 
 <https://github.com/LibreDWG/libredwg>
 
@@ -559,7 +559,7 @@ A C library for **reading and writing DWG files**, part of the GNU project.
 -   Low-level, spec-oriented implementation
 -   Suitable for CAD import/export pipelines
 
-#### ezdxf
+#### ezdxf [![GitHub Stars](https://img.shields.io/github/stars/mozman/ezdxf?style=social)](https://github.com/mozman/ezdxf)
 
 <https://github.com/mozman/ezdxf>
 
@@ -573,7 +573,7 @@ A Python library for **reading, writing, and modifying DXF files**.
 -   Ideal for CAD automation and data processing
 -   Popular in scripting and batch workflows
 
-#### ACadSharp
+#### ACadSharp [![GitHub Stars](https://img.shields.io/github/stars/DomCR/ACadSharp?style=social)](https://github.com/DomCR/ACadSharp)
 
 <https://github.com/DomCR/ACadSharp>
 
@@ -589,7 +589,7 @@ A .NET library for reading, writing, and manipulating DXF and DWG files without 
 -   No AutoCAD dependency
 -   Open-source (MIT license), suitable for automation and CAD tooling
 
-#### dxflib
+#### dxflib [![GitHub Stars](https://img.shields.io/github/stars/LibreCAD/dxflib?style=social)](https://github.com/LibreCAD/dxflib)
 
 <https://github.com/LibreCAD/dxflib>
 
@@ -601,7 +601,7 @@ A widely used C++ DXF parsing library.
 -   Mature & battle-tested
 -   Used by LibreCAD
 
-#### libdxfrw
+#### libdxfrw [![GitHub Stars](https://img.shields.io/github/stars/LibreCAD/libdxfrw?style=social)](https://github.com/LibreCAD/libdxfrw)
 
 <https://github.com/LibreCAD/libdxfrw>
 
@@ -613,7 +613,7 @@ An open-source DXF/DWG read/write library.
 -   Multiple AutoCAD versions
 -   Core dependency for LibreCAD
 
-#### dxf-parser
+#### dxf-parser [![GitHub Stars](https://img.shields.io/github/stars/gdsestimating/dxf-parser?style=social)](https://github.com/gdsestimating/dxf-parser)
 
 <https://github.com/gdsestimating/dxf-parser>
 
@@ -625,7 +625,7 @@ A JavaScript DXF parser for web and Node.js.
 -   Common in web CAD viewers
 -   Easy to extend
 
-#### dxf-json
+#### dxf-json [![GitHub Stars](https://img.shields.io/github/stars/dotoritos-kim/dxf-json?style=social)](https://github.com/dotoritos-kim/dxf-json)
 
 <https://github.com/dotoritos-kim/dxf-json>
 
@@ -641,7 +641,7 @@ A tool for **converting DXF files to JSON format** for easier processing in web 
 
 Tools focused on **converting and exchanging data between CAD file formats** — especially translating proprietary native formats (SolidWorks, CATIA, NX, Creo, Inventor) into neutral interchange formats like STEP.
 
-#### cadmpeg
+#### cadmpeg [![GitHub Stars](https://img.shields.io/github/stars/cadmpeg/cadmpeg?style=social)](https://github.com/cadmpeg/cadmpeg)
 
 <https://github.com/cadmpeg/cadmpeg>
 
@@ -656,7 +656,7 @@ A command-line tool for **inspecting and converting native CAD files**, built in
 -   Rust workspace with reusable crates for embedding native CAD import into applications
 -   Apache 2.0 (code), CC BY 4.0 (docs), cross-platform install (Homebrew, installer scripts, cargo)
 
-#### OpenSKP
+#### OpenSKP [![GitHub Stars](https://img.shields.io/github/stars/iamahsanmehmood/openskp?style=social)](https://github.com/iamahsanmehmood/openskp)
 
 <https://github.com/iamahsanmehmood/openskp>
 
@@ -670,7 +670,7 @@ An open-source **reader, writer and converter for SketchUp `.skp` files**, worke
 -   Blender and FreeCAD add-ons for `.skp` import and export
 -   MIT license
 
-#### sw2step
+#### sw2step [![GitHub Stars](https://img.shields.io/github/stars/maodiehaqi/sw2step?style=social)](https://github.com/maodiehaqi/sw2step)
 
 <https://github.com/maodiehaqi/sw2step>
 
@@ -685,7 +685,7 @@ A 100% local, zero-SolidWorks batch converter and pre-flight checker for transla
 -   Exports Excel-friendly BOM `.csv` and geometry quality reports (closed solids, face counts, max deviation)
 -   Apache 2.0 license; cross-platform Python CLI, loopback-only (`127.0.0.1`) bilingual Web UI, and standalone Windows `.exe`
 
-#### mesh2cad
+#### mesh2cad [![GitHub Stars](https://img.shields.io/github/stars/emirmrkaljevic/mesh2cad?style=social)](https://github.com/emirmrkaljevic/mesh2cad)
 
 <https://github.com/emirmrkaljevic/mesh2cad>
 
@@ -703,7 +703,7 @@ A Python CLI and MCP server that converts an STL mesh of a simple mechanical par
 
 ### Geometry & Modeling Kernels
 
-#### Open Cascade Technology (OCCT)
+#### Open Cascade Technology (OCCT) [![GitHub Stars](https://img.shields.io/github/stars/Open-Cascade-SAS/occt?style=social)](https://github.com/Open-Cascade-SAS/occt)
 
 <https://github.com/Open-Cascade-SAS/occt>
 
@@ -729,7 +729,7 @@ An industrial-grade **B-Rep geometry kernel**.
 
 - Modular C++ class libraries designed for rapid development of domain-specific CAD/CAM/CAE applications.
 
-#### pythonOCC
+#### pythonOCC [![GitHub Stars](https://img.shields.io/github/stars/tpaviot/pythonocc?style=social)](https://github.com/tpaviot/pythonocc)
 
 <https://github.com/tpaviot/pythonocc>
 
@@ -741,7 +741,7 @@ Python bindings for OpenCascade.
 -   Scriptable B-Rep modeling
 -   Research & automation friendly
 
-#### TiGL
+#### TiGL [![GitHub Stars](https://img.shields.io/github/stars/DLR-SC/tigl?style=social)](https://github.com/DLR-SC/tigl)
 
 <https://github.com/DLR-SC/tigl>
 
@@ -757,7 +757,7 @@ A parametric geometry kernel for aircraft design based on CPACS and OpenCASCADE.
 - Multi-language bindings (C, C++, Python, Java, MATLAB)
 - Includes TiGL Viewer for geometry visualization
 
-#### libfive
+#### libfive [![GitHub Stars](https://img.shields.io/github/stars/libfive/libfive?style=social)](https://github.com/libfive/libfive)
 
 <https://github.com/libfive/libfive>
 
@@ -769,7 +769,7 @@ A functional CAD kernel based on implicit geometry (SDF).
 -   Functional modeling paradigm
 -   Excellent for generative CAD
 
-#### USD BRep
+#### USD BRep [![GitHub Stars](https://img.shields.io/github/stars/NVIDIA-Omniverse/usd-brep?style=social)](https://github.com/NVIDIA-Omniverse/usd-brep)
 
 <https://github.com/NVIDIA-Omniverse/usd-brep>
 
@@ -784,7 +784,7 @@ A standalone **NURBS-based boundary representation (B-Rep) solid modeling librar
 -   Interactive Python GUI for exploration
 -   Cross-platform (Windows, Linux, macOS)
 
-#### truck
+#### truck [![GitHub Stars](https://img.shields.io/github/stars/ricosjp/truck?style=social)](https://github.com/ricosjp/truck)
 
 <https://github.com/ricosjp/truck>
 
@@ -798,7 +798,7 @@ A **B-Rep shape processing kernel written in Rust**, developed by RICOS and desi
 -   STEP import/export (truck-stepio)
 -   wgpu-based rendering and shape viewers; JavaScript wrapper (truck-js)
 
-#### Gensolid
+#### Gensolid [![GitHub Stars](https://img.shields.io/github/stars/LAU-MARS/Gensolid?style=social)](https://github.com/LAU-MARS/Gensolid)
 
 <https://github.com/LAU-MARS/Gensolid>
 
@@ -813,7 +813,7 @@ An open-source **B-Rep modeling kernel in Rust, benchmarked against Parasolid**,
 -   Verifier-first development with validity checkers and OCCT differential testing
 -   Pre-alpha status, Apache-2.0
 
-#### Arris
+#### Arris [![GitHub Stars](https://img.shields.io/github/stars/arris-labs/arris?style=social)](https://github.com/arris-labs/arris)
 
 <https://github.com/arris-labs/arris>
 
@@ -830,7 +830,7 @@ A **B-Rep geometry kernel written from scratch in pure Rust** (MIT OR Apache-2.0
 
 ### Constraint Solvers
 
-#### KittyCAD / ezpz
+#### KittyCAD / ezpz [![GitHub Stars](https://img.shields.io/github/stars/KittyCAD/ezpz?style=social)](https://github.com/KittyCAD/ezpz)
 
 <https://github.com/KittyCAD/ezpz>
 
@@ -842,7 +842,7 @@ A modern geometric constraint solver for parametric CAD.
 -   Designed for sketches
 -   Web-CAD ready
 
-#### NeoGeoSolver.NET
+#### NeoGeoSolver.NET [![GitHub Stars](https://img.shields.io/github/stars/NoteCAD/NeoGeoSolver.NET?style=social)](https://github.com/NoteCAD/NeoGeoSolver.NET)
 
 <https://github.com/NoteCAD/NeoGeoSolver.NET>
 
@@ -854,7 +854,7 @@ A geometric constraint solver written in C#.
 -   Educational & practical
 -   Clean solver design
 
-#### Frontier
+#### Frontier [![GitHub Stars](https://img.shields.io/github/stars/Geoplexity/Frontier?style=social)](https://github.com/Geoplexity/Frontier)
 
 <https://github.com/Geoplexity/Frontier>
 
@@ -868,7 +868,7 @@ A research-oriented **geometric constraint solving framework** for parametric CA
 -   Suitable for academic and experimental CAD engines
 -   Clear separation between geometry and solver logic
 
-#### pygeosolve
+#### pygeosolve [![GitHub Stars](https://img.shields.io/github/stars/SeanDS/pygeosolve?style=social)](https://github.com/SeanDS/pygeosolve)
 
 <https://github.com/SeanDS/pygeosolve>
 
@@ -882,7 +882,7 @@ A Python-based **geometric constraint solver** using numerical optimization tech
 -   Easy to integrate with Python CAD workflows
 -   Helpful for understanding constraint-solving fundamentals
 
-#### constraint-solver (gcs)
+#### constraint-solver (gcs) [![GitHub Stars](https://img.shields.io/github/stars/ericPrince/constraint-solver?style=social)](https://github.com/ericPrince/constraint-solver)
 
 <https://github.com/ericPrince/constraint-solver>
 
@@ -896,7 +896,7 @@ A pure-Python **geometric constraint solver** that decomposes a constraint syste
 -   Constraint graph and geometry visualisation for debugging (matplotlib)
 -   Small, readable reference implementation for learning how CAD sketch solvers work
 
-#### PlaneGCS
+#### PlaneGCS [![GitHub Stars](https://img.shields.io/github/stars/CadQuery/PlaneGCS?style=social)](https://github.com/CadQuery/PlaneGCS)
 
 <https://github.com/CadQuery/PlaneGCS>
 
@@ -910,7 +910,7 @@ A standalone C++ packaging of **FreeCAD's planegcs** — the geometric constrain
 -   CMake build with no GUI dependency — usable as a sketch solver in other CAD applications
 -   LGPL-2.1, same solver code used inside FreeCAD
 
-#### SolveSpace Solver (libslvs)
+#### SolveSpace Solver (libslvs) [![GitHub Stars](https://img.shields.io/github/stars/solvespace/solvespace?style=social)](https://github.com/solvespace/solvespace)
 
 <https://github.com/solvespace/solvespace>
 
@@ -925,7 +925,7 @@ The geometric constraint solver from the SolveSpace CAD application (listed unde
 
 ### Mesh Processing & Boolean Engines
 
-#### CGAL
+#### CGAL [![GitHub Stars](https://img.shields.io/github/stars/CGAL/cgal?style=social)](https://github.com/CGAL/cgal)
 
 <https://github.com/CGAL/cgal>
 
@@ -937,7 +937,7 @@ The gold standard for computational geometry.
 -   Exact arithmetic
 -   Research & industrial use
 
-#### libigl
+#### libigl [![GitHub Stars](https://img.shields.io/github/stars/libigl/libigl?style=social)](https://github.com/libigl/libigl)
 
 <https://github.com/libigl/libigl>
 
@@ -949,7 +949,7 @@ A simple geometry processing library.
 -   Academic-friendly
 -   Easy integration
 
-#### Manifold
+#### Manifold [![GitHub Stars](https://img.shields.io/github/stars/elalish/manifold?style=social)](https://github.com/elalish/manifold)
 
 <https://github.com/elalish/manifold>
 
@@ -961,7 +961,7 @@ A fast and robust mesh boolean engine.
 -   Used by OpenSCAD
 -   Performance-focused
 
-#### OpenVDB
+#### OpenVDB [![GitHub Stars](https://img.shields.io/github/stars/AcademySoftwareFoundation/openvdb?style=social)](https://github.com/AcademySoftwareFoundation/openvdb)
 
 <https://github.com/AcademySoftwareFoundation/openvdb>
 
@@ -975,7 +975,7 @@ A sparse volumetric representation library.
 
 ## 🛠 Specialized CAD Tools
 
-#### OpenVSP
+#### OpenVSP [![GitHub Stars](https://img.shields.io/github/stars/OpenVSP/OpenVSP?style=social)](https://github.com/OpenVSP/OpenVSP)
 
 <https://github.com/OpenVSP/OpenVSP>
 
@@ -987,7 +987,7 @@ A parametric aircraft geometry modeling tool developed by NASA.
 -   Aerospace-grade geometry
 -   Industry & research usage
 
-#### Fritzing
+#### Fritzing [![GitHub Stars](https://img.shields.io/github/stars/fritzing/fritzing-app?style=social)](https://github.com/fritzing/fritzing-app)
 
 <https://github.com/fritzing/fritzing-app>
 
@@ -999,7 +999,7 @@ An electronics CAD and prototyping tool.
 -   Maker-friendly
 -   Open hardware ecosystem
 
-#### ModelViewer
+#### ModelViewer [![GitHub Stars](https://img.shields.io/github/stars/sharjith/ModelViewer-Qt?style=social)](https://github.com/sharjith/ModelViewer-Qt)
 
 <https://github.com/sharjith/ModelViewer-Qt>
 
@@ -1013,7 +1013,7 @@ A free **3D CAD and mesh viewer** with analysis tools (a viewer, not a modeller)
 -   Mesh repair, shrink wrap, subdivision and surface analysis (CGAL)
 -   Simulation-result viewer for VTK, CalculiX, Exodus, CGNS, MED and OpenFOAM data
 
-#### caddiff
+#### caddiff [![GitHub Stars](https://img.shields.io/github/stars/angel291592/caddiff?style=social)](https://github.com/angel291592/caddiff)
 
 <https://github.com/angel291592/caddiff>
 
@@ -1025,7 +1025,7 @@ A command-line tool that compares two STEP assemblies and reports what changed, 
 -   Machine-readable change list (`diff_manifest.json`) and exit codes for CI
 -   Headless container image; Apache-2.0
 
-#### Kenzap Nesting
+#### Kenzap Nesting [![GitHub Stars](https://img.shields.io/github/stars/kenzap/nesting-app?style=social)](https://github.com/kenzap/nesting-app)
 
 <https://github.com/kenzap/nesting-app>
 
@@ -1047,7 +1047,7 @@ CAD datasets organized by **representation and supervision type**, covering **me
 Datasets where geometry is represented primarily as **triangle meshes or point clouds**.  
 Commonly used in **3D vision**, **shape generation**, and **geometry learning**, but *not* ideal for parametric CAD reconstruction.
 
-#### ShapeNet (CAD subset)
+#### ShapeNet (CAD subset) [![GitHub Stars](https://img.shields.io/github/stars/ShapeNet/ShapeNet?style=social)](https://github.com/ShapeNet/ShapeNet)
 
 <https://github.com/ShapeNet/ShapeNet>
 
@@ -1060,7 +1060,7 @@ A massive dataset of 3D shapes, including many CAD-like objects.
 -   Widely used ML benchmark
 -   Not parametric or editable CAD
 
-#### PartNet
+#### PartNet [![GitHub Stars](https://img.shields.io/github/stars/daerduoCarey/PartNet?style=social)](https://github.com/daerduoCarey/PartNet)
 
 <https://github.com/daerduoCarey/PartNet>
 
@@ -1073,7 +1073,7 @@ A structured dataset with hierarchical part annotations built on ShapeNet.
 -   Assembly-aware structure
 -   Mesh-based representation
 
-#### Text2Shape
+#### Text2Shape [![GitHub Stars](https://img.shields.io/github/stars/kchen92/text2shape?style=social)](https://github.com/kchen92/text2shape)
 
 [https://github.com/kchen92/text2shape]()
 
@@ -1091,7 +1091,7 @@ A dataset pairing natural language descriptions with 3D shapes.
 Datasets that represent geometry as **procedural CAD programs**, **feature trees**, or **B-Rep solids**.  
 These are critical for **editable CAD**, **design automation**, and **engineering-focused ML**.
 
-#### ABC Dataset (Autodesk)
+#### ABC Dataset (Autodesk) [![GitHub Stars](https://img.shields.io/github/stars/AutodeskAILab/abc?style=social)](https://github.com/AutodeskAILab/abc)
 
 <https://github.com/AutodeskAILab/abc>
 
@@ -1104,7 +1104,7 @@ A large-scale dataset of real-world CAD models.
 -   High-quality solids
 -   Popular benchmark for CAD reconstruction
 
-#### Fusion 360 Gallery Dataset
+#### Fusion 360 Gallery Dataset [![GitHub Stars](https://img.shields.io/github/stars/AutodeskAILab/Fusion360GalleryDataset?style=social)](https://github.com/AutodeskAILab/Fusion360GalleryDataset)
 
 <https://github.com/AutodeskAILab/Fusion360GalleryDataset>
 
@@ -1117,7 +1117,7 @@ A dataset of parametric CAD models with full design history.
 -   Ideal for learning parametric modeling
 -   Strong foundation for CAD ML research
 
-#### DeepCAD
+#### DeepCAD [![GitHub Stars](https://img.shields.io/github/stars/ChrisWu1997/DeepCAD?style=social)](https://github.com/ChrisWu1997/DeepCAD)
 
 <https://github.com/ChrisWu1997/DeepCAD>
 
@@ -1130,7 +1130,7 @@ A parametric CAD dataset with explicit procedural construction sequences.
 -   Clean parametric representation
 -   Ideal for sequence learning and CAD synthesis
 
-#### WHUCAD
+#### WHUCAD [![GitHub Stars](https://img.shields.io/github/stars/fazhihe/WHUCAD?style=social)](https://github.com/fazhihe/WHUCAD)
 
 <https://github.com/fazhihe/WHUCAD>  
 Paper: <https://journals.sagepub.com/doi/10.3233/ICA-240744>
@@ -1212,7 +1212,7 @@ A large-scale **multimodal CAD dataset** designed for unified learning across **
 -   Multimodal CAD representation learning
 -   CAD understanding with language supervision
 
-#### ShapeTalk
+#### ShapeTalk [![GitHub Stars](https://img.shields.io/github/stars/ShapeTalk/ShapeTalk?style=social)](https://github.com/ShapeTalk/ShapeTalk)
 
 [https://github.com/ShapeTalk/ShapeTalk]()
 
@@ -1225,7 +1225,7 @@ A dataset of language grounded in 3D geometry.
 -   Useful for semantic understanding
 -   Often combined with CAD datasets
 
-#### Fusion 360 Gallery + Language (Derived)
+#### Fusion 360 Gallery + Language (Derived) [![GitHub Stars](https://img.shields.io/github/stars/AutodeskAILab/Fusion360GalleryDataset?style=social)](https://github.com/AutodeskAILab/Fusion360GalleryDataset)
 
 <https://github.com/AutodeskAILab/Fusion360GalleryDataset>
 
@@ -1249,7 +1249,7 @@ Please open an issue or submit a pull request to suggest a new project, correct 
 Entries should follow the format already used throughout this list:
 
 ```markdown
-#### Project Name
+#### Project Name [![GitHub Stars](https://img.shields.io/github/stars/owner/repo?style=social)](https://github.com/owner/repo)
 
 <https://github.com/owner/repo>
 

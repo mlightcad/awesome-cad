@@ -687,6 +687,19 @@ A Python CLI and MCP server that converts an STL mesh of a simple mechanical par
 -   MCP server (`mesh2cad mcp`) plus a CLI (`convert`, `params`, `edit`)
 -   MIT license, published on PyPI as `mesh2cad`
 
+#### Stepwright
+
+<https://github.com/Huckcity/stepwright>
+
+Pure-Rust STEP (AP203/AP214/AP242) and IGES 5.3 B-Rep reader and watertight mesh tessellator to STL, glTF, OBJ, and 3MF without OpenCascade.
+
+**Key Features**
+
+-   Zero OpenCascade or C++ kernel dependency — standalone native Rust B-Rep reader and tessellator
+-   Exports watertight STL, glTF, OBJ, and 3MF meshes; benchmarked against OpenCascade 8.0 on 7,610 STEP files (98.6% clean, 99.2% on KiCad packages3D)
+-   Ships as a cross-platform CLI, Rust crate, WebAssembly browser viewer (~700 KB wasm), Python wheel (PyO3), and Blender 4.2+ extension
+-   MIT license (Blender add-on GPL-3.0-or-later)
+
 ## 🧰 CAD Libraries & Kernels
 
 ### Geometry & Modeling Kernels

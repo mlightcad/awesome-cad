@@ -961,6 +961,19 @@ A sparse volumetric representation library.
 -   CAD ↔ VFX pipelines
 -   Extremely scalable
 
+#### Almighty STL Tools [![GitHub Stars](https://img.shields.io/github/stars/founden-bot/almighty-stl-tools?style=social)](https://github.com/founden-bot/almighty-stl-tools)
+
+<https://github.com/founden-bot/almighty-stl-tools>
+
+Zero-dependency TypeScript library for client-side mesh-only STL geometry processing in the browser or Node.js (MIT license, no local CAD application required).
+
+**Key Features**
+
+-   Binary and ASCII STL parser and binary STL serializer
+-   Axis-aligned plane splitting with watertight ear-clipping flat cut caps
+-   Mesh repair (degenerate face removal, vertex welding, outward winding fix) and exact signed-volume calculation
+-   Multi-part STL merging with bed auto-arrangement and uniform or non-uniform resizing
+
 ## 🛠 Specialized CAD Tools
 
 #### OpenVSP [![GitHub Stars](https://img.shields.io/github/stars/OpenVSP/OpenVSP?style=social)](https://github.com/OpenVSP/OpenVSP)

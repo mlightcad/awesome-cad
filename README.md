@@ -544,7 +544,7 @@ Free DWG/DXF viewer that keeps the drawing on the reader's device: the file is d
 -   Vector PDF export on A4 to A0 sheets, fitted or at a fixed scale, written without a PDF library
 -   GPL-3.0, English and Polish, deploys as static files
 
-#### Flyfish CAD Viewer
+#### Flyfish CAD Viewer [![GitHub Stars](https://img.shields.io/github/stars/flyfish-dev/cad-viewer?style=social)](https://github.com/flyfish-dev/cad-viewer)
 
 <https://github.com/flyfish-dev/cad-viewer>
 

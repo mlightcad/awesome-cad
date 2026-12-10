@@ -687,6 +687,20 @@ A Python CLI and MCP server that converts an STL mesh of a simple mechanical par
 -   MCP server (`mesh2cad mcp`) plus a CLI (`convert`, `params`, `edit`)
 -   MIT license, published on PyPI as `mesh2cad`
 
+#### gcode2mesh
+
+<https://github.com/huuhuybn/gcode2mesh>
+
+A Python CLI and library that reconstructs an approximate 3D mesh (STL, OBJ, GLB, PLY) from 3D-printer or CNC G-code toolpaths, for when only the sliced or CAM file is left.
+
+**Key Features**
+
+-   Reads 3D-printer `.gcode` and CNC `.nc` programs into toolpath polylines (`parse_paths`)
+-   Solid reconstruction with the `voxel` extra (scipy + scikit-image), or tubes with trimesh alone
+-   Writes STL, OBJ, GLB and PLY through trimesh
+-   CLI (`gcode2mesh in.gcode out.stl --radius 0.2`) and Python API (`convert`, `parse_paths`, `paths_to_mesh`)
+-   MIT license, published on PyPI as `gcode2mesh`
+
 ## 🧰 CAD Libraries & Kernels
 
 ### Geometry & Modeling Kernels

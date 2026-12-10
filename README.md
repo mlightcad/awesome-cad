@@ -687,6 +687,19 @@ A Python CLI and MCP server that converts an STL mesh of a simple mechanical par
 -   MCP server (`mesh2cad mcp`) plus a CLI (`convert`, `params`, `edit`)
 -   MIT license, published on PyPI as `mesh2cad`
 
+#### 3D Format Conversion Benchmarks
+
+<https://github.com/Jeremyymxiao/3d-format-conversion-benchmarks>
+
+An open-source (MIT) **3MF-to-STL interoperability test suite** with reproducible fixtures, cross-tool runner scripts, and a zero-dependency Python binary STL inspector.
+
+**Key Features**
+
+-   Five downloadable `.3mf` fixtures covering `unit="inch"` scaling, open boundaries, unknown `requiredextensions`, slicer `negative_part` cutters, and multi-plate builds
+-   Reproduction commands and measured JSON results for Blender (`ThreeMF_io`), Three.js (`ThreeMFLoader`), Assimp, `trimesh`, and browser conversion. Blender runs use a local Blender installation and the add-on
+-   Standard-library Python STL inspector reporting triangle counts, bounding-box dimensions, degenerate triangles, boundary and non-manifold edges, and signed volume for closed meshes
+-   Results for 64 compatibility cases, including 3MF Consortium tests and slicer samples, with original download links and SHA-256 hashes
+
 ## 🧰 CAD Libraries & Kernels
 
 ### Geometry & Modeling Kernels

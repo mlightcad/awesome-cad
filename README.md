@@ -1154,6 +1154,18 @@ A million-scale dataset of **executable CadQuery construction sequences** synthe
 -   Image-to-CAD reconstruction from multi-view renders
 -   Benchmarking generative CAD models on diverse, validated geometry
 
+#### CAD Geometry Test Suite
+
+<https://github.com/Coreyk888/cad-geometry-test-suite>
+
+An MIT-licensed collection of synthetic DXF and STEP files for testing CAD import and geometry validation. Each file has numeric expectations for the geometry it exercises.
+
+**Key Features**
+
+-   STEP solids with analytic volume, surface area, bounding dimensions, and solid counts.
+-   DXF cases for open contours, reversed duplicate lines, bulges, splines, and drawing units.
+-   Machine-readable expectations and Python verification that reopens the fixtures.
+
 ### 📝 Text-Guided / Text-to-CAD Datasets
 
 Datasets that **align natural language with CAD models or CAD programs**, enabling research in  

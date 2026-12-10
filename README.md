@@ -445,6 +445,19 @@ A **parametric CAD where the model is code**, written in D and built on OpenCasc
 -   STEP / STL / 3MF export and 2D drawings
 -   MCP server: AI agents work in the same window you use, and you can work alongside them
 
+#### floorplan-dxf-kit [![GitHub Stars](https://img.shields.io/github/stars/northbeam-dev/floorplan-dxf-kit?style=social)](https://github.com/northbeam-dev/floorplan-dxf-kit)
+
+<https://github.com/northbeam-dev/floorplan-dxf-kit>
+
+Zero-dependency **Binary-Space Partitioning (BSP) architectural floor-plan packer and layered AutoCAD `.DXF` generator** (MIT) for Node, Bun, and Workers, powering [FreeAIFloorPlan.com](https://freeaifloorplan.com).
+
+**Key Features**
+
+-   Deterministic zero-overlap room geometry packing with built-in architectural presets (ranch, 40x60 barndominium, compact 3BR)
+-   5-layer AutoCAD `AC1009` `.DXF` writer (`WALLS`, `DOORS`, `WINDOWS`, `FURNITURE`, `ROOM_LABELS`)
+-   Framing, drywall, and flooring carton Bill of Materials (`--bom`) estimator plus imperial/metric blueprint scale converter (`1/4" = 1'-0"`, `1:50`, `1:100`)
+-   Zero runtime dependencies with built-in `--self-test` suite
+
 ## 🤖 AI-Assisted Design & Agents
 
 Projects related to **CAD MCP servers, AI agents, agent skills, and harness plugins** have moved to a dedicated list:

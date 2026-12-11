@@ -544,6 +544,20 @@ Free DWG/DXF viewer that keeps the drawing on the reader's device: the file is d
 -   Vector PDF export on A4 to A0 sheets, fitted or at a fixed scale, written without a PDF library
 -   GPL-3.0, English and Polish, deploys as static files
 
+#### STL & 3MF Quick Inspector [![GitHub Stars](https://img.shields.io/github/stars/meshtooly/stl-3mf-quick-inspector?style=social)](https://github.com/meshtooly/stl-3mf-quick-inspector)
+
+<https://github.com/meshtooly/stl-3mf-quick-inspector>
+
+A zero-dependency, 100% client-side Chrome and Firefox extension for inspecting local Binary/ASCII STL and ZIP-compressed 3MF 3D printing meshes offline with zero permissions.
+
+**Key Features**
+
+-   Native Binary/ASCII STL and 3MF parsing using browser-built-in `DecompressionStream` (zero external libraries or server uploads)
+-   Interactive Canvas 3D preview with drag orbit, zoom, solid/wireframe toggle, and full-tab view
+-   Bounding-box measurement (mm/inches), tetrahedral volume calculation, and PLA filament estimate
+-   Local edge-manifold health audit (open boundary edges, non-manifold edges, degenerate faces) and 3D printer build-plate fit presets
+-   MIT license; Manifest V3 for Chrome and Firefox
+
 ## 📐 DXF / DWG Parsers & Libraries
 
 #### LibreDWG [![GitHub Stars](https://img.shields.io/github/stars/LibreDWG/libredwg?style=social)](https://github.com/LibreDWG/libredwg)

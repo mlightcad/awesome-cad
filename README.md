@@ -687,6 +687,20 @@ A Python CLI and MCP server that converts an STL mesh of a simple mechanical par
 -   MCP server (`mesh2cad mcp`) plus a CLI (`convert`, `params`, `edit`)
 -   MIT license, published on PyPI as `mesh2cad`
 
+#### stl-to-step [![GitHub Stars](https://img.shields.io/github/stars/shenjiayi692-maker/stl-to-step?style=social)](https://github.com/shenjiayi692-maker/stl-to-step)
+
+<https://github.com/shenjiayi692-maker/stl-to-step>
+
+A zero-dependency JavaScript library and CLI that writes a triangle mesh (binary or ASCII STL) as a **STEP AP214** file, so mesh-only parts can be opened in CAD programs that expect STEP.
+
+**Key Features**
+
+-   Faceted output: each triangle becomes one planar face; no plane/cylinder recognition, so holes and fillets are not editable by dimension
+-   Closed meshes are written as a `MANIFOLD_SOLID_BREP`, open meshes as a `SHELL_BASED_SURFACE_MODEL`
+-   Merges coincident vertices so neighbouring faces share edges
+-   Plain ESM, runs in browsers and Node.js 18+, with a small CLI (`stl-to-step input.stl`); no CAD application needed
+-   MIT license
+
 ## 🧰 CAD Libraries & Kernels
 
 ### Geometry & Modeling Kernels

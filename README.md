@@ -1026,6 +1026,19 @@ An open-source (Apache-2.0) desktop app for **2D nesting of DXF parts** on sheet
 -   Common-line cutting and engraving layers
 -   Built for CNC, laser and plasma
 
+#### 3D PrintHaus STL Mesh Specs [![GitHub Stars](https://img.shields.io/github/stars/mcichael1-eng/3dprinthaus-stl-mesh-specs?style=social)](https://github.com/mcichael1-eng/3dprinthaus-stl-mesh-specs)
+
+<https://github.com/mcichael1-eng/3dprinthaus-stl-mesh-specs>
+
+A zero-dependency TypeScript binary `.STL` mesh writer and machine-readable dimensional tolerance reference for Gridfinity, IKEA Skadis, Multiboard, and Honeycomb Storage Wall (HSW) parametric parts, extracted from [3D PrintHaus](https://3dprinthaus.com).
+
+**Key Features**
+
+-   Watertight little-endian binary `.STL` serializer (`DataView`) with slicer-safe 80-byte header handling
+-   Signed tetrahedral volume (`cm³`) and PLA mass estimation for browser or Node.js pipelines
+-   Machine-readable JSON tolerances for Gridfinity, IKEA Skadis, Multiboard, HSW, and 0.4 mm FDM nozzle clearances
+-   MIT licensed with zero runtime dependencies
+
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

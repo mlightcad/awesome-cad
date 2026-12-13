@@ -1026,6 +1026,19 @@ An open-source (Apache-2.0) desktop app for **2D nesting of DXF parts** on sheet
 -   Common-line cutting and engraving layers
 -   Built for CNC, laser and plasma
 
+#### stl-mesh-audit (STL Repair Lab) [![GitHub Stars](https://img.shields.io/github/stars/jerryjiao/stl-mesh-audit?style=social)](https://github.com/jerryjiao/stl-mesh-audit)
+
+<https://github.com/jerryjiao/stl-mesh-audit>
+
+A zero-dependency Node.js CLI for pre-slice **STL mesh topology diagnostics** and reproducible Binary STL, ASCII STL, and 3MF format benchmarks, companion to the browser-local `manifold-3d` WebAssembly repair workbench at [stlrepairlab.com](https://stlrepairlab.com/).
+
+**Key Features**
+
+-   Verifies Binary STL `84 + 50N` byte-length integrity and catches the legacy `"solid"` binary header trap
+-   Detects open boundary edges, non-manifold edges, inverted face normals, and degenerate triangles locally
+-   Computes exact signed solid volume and bounding-box dimensions in millimeters
+-   Generates reproducible 12-to-500k triangle Binary STL vs. ASCII STL vs. compressed 3MF size benchmarks
+-   Zero runtime dependencies, MIT license
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

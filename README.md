@@ -1026,6 +1026,19 @@ An open-source (Apache-2.0) desktop app for **2D nesting of DXF parts** on sheet
 -   Common-line cutting and engraving layers
 -   Built for CNC, laser and plasma
 
+#### KerfSheet CLI [![GitHub Stars](https://img.shields.io/github/stars/boyceyanlp-cyber/kerfsheet-cli?style=social)](https://github.com/boyceyanlp-cyber/kerfsheet-cli)
+
+<https://github.com/boyceyanlp-cyber/kerfsheet-cli>
+
+A zero-dependency MIT-licensed Node.js CLI for **DXF and SVG laser/CNC geometry inspection, line stitching, and cut-path estimation**.
+
+**Key Features**
+
+-   Parses DXF (including disconnected Fusion 360 `LINE`/`ARC` segments, `LWPOLYLINE`, R12 `POLYLINE`/`VERTEX`, `CIRCLE`, `ELLIPSE`) and SVG locally with zero cloud calls
+-   Automatically detects `$INSUNITS` and physical SVG units (inches / mm)
+-   Groups interior bolt/cutout holes with their parent contour and computes cut path length, pierce count, and estimated machine runtime
+-   Outputs human-readable summaries or structured JSON for shop quoting and CAM pipelines
+
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

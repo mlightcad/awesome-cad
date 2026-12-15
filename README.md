@@ -1026,6 +1026,20 @@ An open-source (Apache-2.0) desktop app for **2D nesting of DXF parts** on sheet
 -   Common-line cutting and engraving layers
 -   Built for CNC, laser and plasma
 
+#### DXF Pre-Check [![GitHub Stars](https://img.shields.io/github/stars/bsw1223good/dxf-precheck?style=social)](https://github.com/bsw1223good/dxf-precheck)
+
+<https://github.com/bsw1223good/dxf-precheck>
+
+A free, open-source browser-based tool that checks DXF files for common problems before they are imported into laser-cutting software, and can write a cleaned copy.
+
+**Key Features**
+
+-   Flags binary DXF/DWG files, empty model space, turned-off or frozen layers and risky or unsupported objects
+-   Reports missing units, non-zero Z coordinates and drawings far from the origin
+-   Finds potential duplicate straight lines, nearly closed polylines and very short segments
+-   Optional cleaned ASCII DXF (R12) copy: removes duplicate straight lines and joins line ends within a tolerance where exactly two ends meet, per layer and colour
+-   Runs locally in the browser; files are not uploaded; MIT license
+
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

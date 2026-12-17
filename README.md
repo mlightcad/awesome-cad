@@ -345,6 +345,20 @@ A free, open-source (GPL-3.0) **parametric 3D CAD application that runs entirely
 -   Documents stay on your machine, with optional Google Drive sync; also works offline
 -   Works with AI agents through a built-in MCP server (when self-hosted)
 
+#### SolidFrame [![GitHub Stars](https://img.shields.io/github/stars/nazeeh111/SolidFrame?style=social)](https://github.com/nazeeh111/SolidFrame)
+
+<https://github.com/nazeeh111/SolidFrame>  
+Live app: <https://nazeeh111.github.io/SolidFrame/>
+
+An open-source (AGPL-3.0) **parametric CAD app that runs in the browser**, built on Chili3D and the OpenCascade WebAssembly kernel.
+
+**Key Features**
+
+-   Constrained sketches and editable solid features
+-   Built on Chili3D and OpenCascade via WebAssembly
+-   STEP and STL export
+-   Runs in the browser
+
 ## 🧑‍💻 Code-Driven / Scriptable CAD
 
 Design CAD models using **code instead of GUI interactions** — ideal for **reproducible, parametric, automated, and version-controlled** workflows.

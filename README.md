@@ -83,6 +83,18 @@ An open-source **clean-room reimplementation of Autodesk AutoCAD** in pure Rust,
 -   Cross-platform desktop (macOS, Windows, Linux, FreeBSD) and web (WebAssembly)
 -   Agent-friendly: MCP server, JSON control channel, and CLI for automation
 
+#### SparkLine Studio [![GitHub Stars](https://img.shields.io/github/stars/FerX/sparkline-studio?style=social)](https://github.com/FerX/sparkline-studio)
+
+<https://github.com/FerX/sparkline-studio>
+
+Desktop 2D CAD for laser cutting and engraving on macOS, Windows and Linux.
+
+**Key Features**
+
+-   Offline vector drawing and dimensioning
+-   Box design with finger joints
+-   Part nesting and laser job previews
+
 #### Zephyr [![GitHub Stars](https://img.shields.io/github/stars/joseph-montanez/zephyr?style=social)](https://github.com/joseph-montanez/zephyr)
 
 <https://github.com/joseph-montanez/zephyr>

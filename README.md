@@ -1056,6 +1056,18 @@ An open-source (GPL-3.0-or-later) **electronics CAD suite for PCB design** writt
 -   Native Rust autorouter for selected nets
 -   Windows, macOS (Apple silicon) and Linux; works offline and needs no KiCad install
 
+#### DatumGuard [![GitHub Stars](https://img.shields.io/github/stars/tjwnsdhfz/datumguard?style=social)](https://github.com/tjwnsdhfz/datumguard)
+
+<https://github.com/tjwnsdhfz/datumguard>
+
+A Python toolkit that reopens generated DXF drawings and STEP solids to check their geometry against the original design requirements. The local checks run without a desktop CAD application.
+
+**Key Features**
+
+-   Detects gaps in DXF floor plans and checks wall centerlines against outlines
+-   Reimports STEP B-Rep parts with OpenCascade to measure hole diameters and axis positions
+-   Withholds the export bundle when required dimensions fail verification
+
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

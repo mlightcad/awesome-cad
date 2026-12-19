@@ -460,6 +460,22 @@ A **parametric CAD where the model is code**, written in D and built on OpenCasc
 -   STEP / STL / 3MF export and 2D drawings
 -   MCP server: AI agents work in the same window you use, and you can work alongside them
 
+#### Waterfall CAD [![GitHub Stars](https://img.shields.io/github/stars/joe-warren/opencascade-hs?style=social)](https://github.com/joe-warren/opencascade-hs)
+
+<https://github.com/joe-warren/opencascade-hs>
+
+Playground: <https://doscienceto.it/waterpark/>
+
+A **declarative CAD/solid modeling Haskell library**, based on the OpenCascade kernel.
+
+**Key Features**
+
+-   B-Rep modeling via OpenCascade: fillets, chamfers, lofts and more
+-   STEP / STL / OBJ / glTF output
+-   Diagram output to SVG
+-   Purely functional API
+-   [Browser-based playground](https://doscienceto.it/waterpark/)
+
 ## 🤖 AI-Assisted Design & Agents
 
 Projects related to **CAD MCP servers, AI agents, agent skills, and harness plugins** have moved to a dedicated list:

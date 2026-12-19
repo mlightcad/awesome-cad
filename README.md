@@ -460,6 +460,22 @@ A **parametric CAD where the model is code**, written in D and built on OpenCasc
 -   STEP / STL / 3MF export and 2D drawings
 -   MCP server: AI agents work in the same window you use, and you can work alongside them
 
+#### ImplicitCAD [![GitHub Stars](https://img.shields.io/github/stars/Haskell-Things/ImplicitCAD?style=social)](https://github.com/Haskell-Things/ImplicitCAD)
+
+<https://github.com/Haskell-Things/ImplicitCAD>
+
+Website: <https://implicitcad.org/>
+
+An open-source (AGPL-3.0) **programmatic CAD system written in Haskell**, with its own implicit-function CAD kernel. It can be used as a Haskell library, or via its own extended implementation of the OpenSCAD language.
+
+**Key Features**
+
+-   Pure Haskell CAD kernel
+-   CSG with rounded unions, intersections and differences
+-   Reads OpenSCAD-style files (ExtOpenSCAD)
+-   2D and 3D output: SVG, STL, OBJ and more
+-   G-code generation
+
 ## 🤖 AI-Assisted Design & Agents
 
 Projects related to **CAD MCP servers, AI agents, agent skills, and harness plugins** have moved to a dedicated list:

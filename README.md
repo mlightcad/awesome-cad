@@ -1026,6 +1026,21 @@ An open-source (Apache-2.0) desktop app for **2D nesting of DXF parts** on sheet
 -   Common-line cutting and engraving layers
 -   Built for CNC, laser and plasma
 
+#### Kelvin [![GitHub Stars](https://img.shields.io/github/stars/hridaya423/kelvin?style=social)](https://github.com/hridaya423/kelvin)
+
+<https://github.com/hridaya423/kelvin>
+
+An open-source (GPL-3.0-or-later) **electronics CAD suite for PCB design** written in Rust, which opens and saves standard KiCad 10 projects. It is an independent project in early beta, not affiliated with KiCad.
+
+**Key Features**
+
+-   Schematic, board, 3D, Gerber, footprint and symbol editors in one wgpu window
+-   Reads and writes KiCad 10 files; the 767 KiCad 10 corpus files it was tested on re-save byte-identical
+-   Imports Altium, Eagle, EasyEDA, LTspice and seven other formats
+-   `kicad-cli`-compatible command line, with fabrication zips for JLCPCB, PCBWay and OSH Park
+-   Native Rust autorouter for selected nets
+-   Windows, macOS (Apple silicon) and Linux; works offline and needs no KiCad install
+
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

@@ -285,7 +285,7 @@ A long-standing open-source (LGPL-2.1) **CAD/CAE platform built on OpenCASCADE**
 -   Python scripting and a CORBA-based module architecture
 -   Cross-platform desktop (Linux, Windows); LGPL-2.1
 
-#### DabbleCAD
+#### DabbleCAD [![GitHub Stars](https://img.shields.io/github/stars/DJMcNewgent/DabbleCAD?style=social)](https://github.com/DJMcNewgent/DabbleCAD)
 
 <https://github.com/DJMcNewgent/DabbleCAD>
 
@@ -299,6 +299,7 @@ An offline, open-source (Apache-2.0) **shape-based 3D modeler in the style of Ti
 -   2D laser and CNC workspaces with SVG/DXF import and export, G-code output, and USB control of GRBL machines
 -   Imports STL, OBJ, GLB/glTF, 3MF, and PLY; exports STL, 3MF, OBJ, and GLB
 -   Cross-platform desktop (Windows, macOS, Linux) built on Electron and Three.js; no account or cloud required
+
 ### Web-Based 3D CAD
 
 #### jsketcher [![GitHub Stars](https://img.shields.io/github/stars/xibyte/jsketcher?style=social)](https://github.com/xibyte/jsketcher)

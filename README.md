@@ -1056,6 +1056,21 @@ An open-source (GPL-3.0-or-later) **electronics CAD suite for PCB design** writt
 -   Native Rust autorouter for selected nets
 -   Windows, macOS (Apple silicon) and Linux; works offline and needs no KiCad install
 
+#### Structural CAD Analyzer (SCA) [![GitHub Stars](https://img.shields.io/github/stars/serhanapak/pafta_araci?style=social)](https://github.com/serhanapak/pafta_araci)
+
+<https://github.com/serhanapak/pafta_araci>
+
+An open-source (MIT) tool for structural CAD drawing review and preliminary geometric quality control of reinforced concrete floor plans, currently in beta.
+
+**Key Features**
+
+-   DXF and DWG reading without requiring AutoCAD
+-   Automatic detection of columns, beams, shear wall candidates and grid axes
+-   Unit verification and user-confirmed scale suggestions from section labels
+-   Geometric checks with traceability to source CAD entities
+-   Annotated DXF, CSV and JSON export
+-   Desktop interface in seven languages
+
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

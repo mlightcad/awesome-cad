@@ -285,6 +285,21 @@ A long-standing open-source (LGPL-2.1) **CAD/CAE platform built on OpenCASCADE**
 -   Python scripting and a CORBA-based module architecture
 -   Cross-platform desktop (Linux, Windows); LGPL-2.1
 
+#### DabbleCAD [![GitHub Stars](https://img.shields.io/github/stars/DJMcNewgent/DabbleCAD?style=social)](https://github.com/DJMcNewgent/DabbleCAD)
+
+<https://github.com/DJMcNewgent/DabbleCAD>
+
+An offline, open-source (Apache-2.0) **shape-based 3D modeler in the style of Tinkercad**, with laser, CNC, and depth-map workspaces in the same desktop app.
+
+**Key Features**
+
+-   Mesh-based solid modeling (not B-Rep): parametric primitives, holes, groups, fillets, and bevels, with Booleans by Manifold for closed, printable results
+-   Sketch-and-extrude tool and generators for threads, hinges, snap clips, and lidded boxes
+-   Mesh tools for imported models: sculpt, plane cut, hollow, remesh, repair, and print analysis
+-   2D laser and CNC workspaces with SVG/DXF import and export, G-code output, and USB control of GRBL machines
+-   Imports STL, OBJ, GLB/glTF, 3MF, and PLY; exports STL, 3MF, OBJ, and GLB
+-   Cross-platform desktop (Windows, macOS, Linux) built on Electron and Three.js; no account or cloud required
+
 ### Web-Based 3D CAD
 
 #### jsketcher [![GitHub Stars](https://img.shields.io/github/stars/xibyte/jsketcher?style=social)](https://github.com/xibyte/jsketcher)
@@ -317,7 +332,7 @@ A lightweight **web-based 2D/3D CAD editor** focused on sketches and parametric 
 #### SolidCraft [![GitHub Stars](https://img.shields.io/github/stars/tangency-labs/solidcraft?style=social)](https://github.com/tangency-labs/solidcraft)
 
 <https://github.com/tangency-labs/solidcraft>  
-Website: <https://solidcraftcad.com>
+Website: <https://solidcraft.io>
 
 An open-source **parametric CAD app built in Rust**, running directly in the browser as well as native desktop builds.
 
@@ -1025,6 +1040,21 @@ An open-source (Apache-2.0) desktop app for **2D nesting of DXF parts** on sheet
 -   Live preview while nesting runs
 -   Common-line cutting and engraving layers
 -   Built for CNC, laser and plasma
+
+#### Kelvin [![GitHub Stars](https://img.shields.io/github/stars/hridaya423/kelvin?style=social)](https://github.com/hridaya423/kelvin)
+
+<https://github.com/hridaya423/kelvin>
+
+An open-source (GPL-3.0-or-later) **electronics CAD suite for PCB design** written in Rust, which opens and saves standard KiCad 10 projects. It is an independent project in early beta, not affiliated with KiCad.
+
+**Key Features**
+
+-   Schematic, board, 3D, Gerber, footprint and symbol editors in one wgpu window
+-   Reads and writes KiCad 10 files; the 767 KiCad 10 corpus files it was tested on re-save byte-identical
+-   Imports Altium, Eagle, EasyEDA, LTspice and seven other formats
+-   `kicad-cli`-compatible command line, with fabrication zips for JLCPCB, PCBWay and OSH Park
+-   Native Rust autorouter for selected nets
+-   Windows, macOS (Apple silicon) and Linux; works offline and needs no KiCad install
 
 #### DatumGuard [![GitHub Stars](https://img.shields.io/github/stars/tjwnsdhfz/datumguard?style=social)](https://github.com/tjwnsdhfz/datumguard)
 

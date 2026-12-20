@@ -1184,6 +1184,21 @@ A million-scale dataset of **executable CadQuery construction sequences** synthe
 -   Image-to-CAD reconstruction from multi-view renders
 -   Benchmarking generative CAD models on diverse, validated geometry
 
+#### PartSpec [![GitHub Stars](https://img.shields.io/github/stars/rrrrrremy/partspec-mcp?style=social)](https://github.com/rrrrrremy/partspec-mcp)
+
+<https://partspec.dev>  
+<https://github.com/rrrrrremy/partspec-mcp>
+
+A registry of real standard mechanical and electronic CAD parts as STEP B-Rep solids paired with structured `part.json` interface manifests, plus on-demand parametric generation. Accessible over REST, OpenAPI 3.1, and Streamable HTTP MCP with no login required.
+
+**Key Features**
+
+-   13,635 STEP B-Rep models across 14 categories (connectors, electronics, machine parts, fasteners, sensors, bearings, extrusions, motors, pneumatics)
+-   Structured `part.json` manifests with canonical coordinate frames, mounting holes, mating faces, keep-out zones, and preview renders
+-   80 parametric OpenCASCADE generators that build custom standard sizes on demand
+-   Per-part SPDX license tags with `permissive_only=1` filtering and attribution files
+-   Envelope and full STEP variants for layout checks and final assemblies
+
 ### 📝 Text-Guided / Text-to-CAD Datasets
 
 Datasets that **align natural language with CAD models or CAD programs**, enabling research in  

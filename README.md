@@ -460,6 +460,20 @@ A **parametric CAD where the model is code**, written in D and built on OpenCasc
 -   STEP / STL / 3MF export and 2D drawings
 -   MCP server: AI agents work in the same window you use, and you can work alongside them
 
+#### aicad-mcp [![GitHub Stars](https://img.shields.io/github/stars/ACs-del/aicad-mcp?style=social)](https://github.com/ACs-del/aicad-mcp)
+
+<https://github.com/ACs-del/aicad-mcp>
+
+An open-source (MIT) **TypeScript library, CLI, and MCP server** for deterministic parametric CAD in Node.js/WASM (`npm install aicad-mcp`), combining `manifold-3d` and `replicad` / OpenCascade with no external CAD desktop app required.
+
+**Key Features**
+
+-   Watertight binary `.stl` generation verified as closed single bodies (`manifold-3d`)
+-   Exact analytic B-rep `.step` (ISO-10303-21) export via `replicad` / OpenCascade
+-   Built-in Gridfinity 42 mm / 7 mm standard, involute spur gears, and `M2–M10` FDM clearances
+-   SVG-to-AutoCAD R12 `.dxf` converter in millimeters
+-   Runs locally in Node.js (`>=20`) as a library, CLI (`npx aicad-mcp`), or stdio MCP server
+
 ## 🤖 AI-Assisted Design & Agents
 
 Projects related to **CAD MCP servers, AI agents, agent skills, and harness plugins** have moved to a dedicated list:

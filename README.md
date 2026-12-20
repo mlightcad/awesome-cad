@@ -1056,6 +1056,18 @@ An open-source (GPL-3.0-or-later) **electronics CAD suite for PCB design** writt
 -   Native Rust autorouter for selected nets
 -   Windows, macOS (Apple silicon) and Linux; works offline and needs no KiCad install
 
+#### PartGauge CAD Preflight Benchmark [![GitHub Stars](https://img.shields.io/github/stars/berylapps/partgauge-cad-preflight-bench?style=social)](https://github.com/berylapps/partgauge-cad-preflight-bench)
+
+<https://github.com/berylapps/partgauge-cad-preflight-bench>
+
+MIT-licensed **`.DXF` / `.STEP` / `.IGES` RFQ test packs**, OpenCASCADE WebAssembly (`occt-import-js`) geometry accuracy benchmarks, and a Playwright zero-upload CSP verifier for offline CAD quoting workflows.
+
+**Key Features**
+
+-   3 realistic RFQ sample packs (clean sheet metal DXFs, defective DXFs with open gaps and duplicate burn lines, and mixed STEP/IGES assemblies)
+-   Analytical ground-truth WASM benchmarks (`0.000001%` DXF cut-length error, `0.000%` STEP cube volume error)
+-   Standalone Playwright verifier asserting `0` bytes uploaded under strict `connect-src 'self'` worker CSP
+
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

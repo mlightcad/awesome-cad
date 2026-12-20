@@ -559,6 +559,19 @@ Free DWG/DXF viewer that keeps the drawing on the reader's device: the file is d
 -   Vector PDF export on A4 to A0 sheets, fitted or at a fixed scale, written without a PDF library
 -   GPL-3.0, English and Polish, deploys as static files
 
+#### cad-web-tools [![GitHub Stars](https://img.shields.io/github/stars/zeropartcad/cad-web-tools?style=social)](https://github.com/zeropartcad/cad-web-tools)
+
+<https://github.com/zeropartcad/cad-web-tools>
+
+Zero-dependency, zero-copyleft (MIT) browser-local CAD & CNC engineering toolkit in pure ES2020 JavaScript — including an interactive DXF viewer/area/hole checker, binary/ASCII STL volume & watertightness checker, ISO 261/273/4762 thread calculator, and CNC DFM / sheet-metal bend calculator (live demos at <https://zeropart.dev/tools>).
+
+**Key Features**
+
+-   100% client-side in pure Vanilla JS (zero uploads, zero server dependency, zero LGPL/GPL dependencies)
+-   ASCII DXF parser (`LINE`, `CIRCLE`, `ARC`, `LWPOLYLINE` bulge arcs) with closed-loop hole detection, net 2D area (`mm²`), and cut-length calculation
+-   Binary & ASCII STL 3D viewer with exact divergence-theorem volume, 12-material mass lookup, and directed half-edge watertightness verification
+-   Reusable ESM math library (`src/core-math.mjs`) with automated Node.js unit tests
+
 ## 📐 DXF / DWG Parsers & Libraries
 
 #### LibreDWG [![GitHub Stars](https://img.shields.io/github/stars/LibreDWG/libredwg?style=social)](https://github.com/LibreDWG/libredwg)

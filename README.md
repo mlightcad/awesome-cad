@@ -1056,6 +1056,19 @@ An open-source (GPL-3.0-or-later) **electronics CAD suite for PCB design** writt
 -   Native Rust autorouter for selected nets
 -   Windows, macOS (Apple silicon) and Linux; works offline and needs no KiCad install
 
+#### OXXRING Parametric O-Ring Groove & DXF Generator [![GitHub Stars](https://img.shields.io/github/stars/oxxring/oring-cad-groove-generator?style=social)](https://github.com/oxxring/oring-cad-groove-generator)
+
+<https://github.com/oxxring/oring-cad-groove-generator>
+
+Zero-dependency MIT Python CLI (`pip install oxxring-groove-dxf`), FreeCAD macro, and offline browser tool generating 1:1 AutoCAD R12 `.DXF` hydraulic O-ring gland cross-sections for all 394 SAE AS568D and 103 ISO 3601 metric sizes.
+
+**Key Features**
+
+-   Exports 1:1 AutoCAD R12 `.DXF` cross-section profiles and FreeCAD parametric macros
+-   Supports static radial, dynamic piston/rod, and axial face grooves with 0, 1, or 2 PTFE backup rings
+-   Built-in coupled thermal-expansion + fluid-swell groove-fill verification against 85% static / 80% dynamic limits
+-   Archived with permanent CERN Zenodo DOI (`10.5281/zenodo.25460954`) and zero runtime dependencies
+
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

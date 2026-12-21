@@ -1184,6 +1184,21 @@ A million-scale dataset of **executable CadQuery construction sequences** synthe
 -   Image-to-CAD reconstruction from multi-view renders
 -   Benchmarking generative CAD models on diverse, validated geometry
 
+#### IC Test Socket 3D STEP & DXF Library [![GitHub Stars](https://img.shields.io/github/stars/uu0913199-dot/ic-test-socket-3d-step-library?style=social)](https://github.com/uu0913199-dot/ic-test-socket-3d-step-library)
+
+<https://github.com/uu0913199-dot/ic-test-socket-3d-step-library>  
+Zenodo DOI: <https://doi.org/10.5281/zenodo.25455169>
+
+An open MIT-licensed B-Rep CAD dataset of 54 parametric JEDEC and power IC test socket assemblies (plus a sanitized QFN-32 3-plate CNC sample package) designed for PCB keep-out review and mechanical enclosure co-design.
+
+**Key Features**
+
+-   54 solid B-Rep 3D STEP (AP214) assemblies across BGA, FCBGA, QFN, DFN, WSON, WLCSP, SOIC, TSSOP, TO-247-4L Kelvin, TOLL-8L, D2PAK-7L, and LFPAK-8 packages
+-   Matching 2D AutoCAD R12 DXF keep-out drawings, SVG PCB footprint diagrams, and Blender 4.5 3D reference renders
+-   Sanitized multi-plate QFN-32 CNC assembly release archive (`v1.0.0`) with no proprietary vendor CAD dependencies
+-   Works directly in FreeCAD, KiCad, SolidWorks, Fusion, and browser-based STEP/DXF viewers
+-   MIT license with permanent CERN Zenodo archival DOI (`10.5281/zenodo.25455169`)
+
 ### 📝 Text-Guided / Text-to-CAD Datasets
 
 Datasets that **align natural language with CAD models or CAD programs**, enabling research in  

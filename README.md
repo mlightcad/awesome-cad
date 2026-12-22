@@ -1028,6 +1028,18 @@ A command-line tool that compares two STEP assemblies and reports what changed, 
 -   Machine-readable change list (`diff_manifest.json`) and exit codes for CI
 -   Headless container image; Apache-2.0
 
+#### ObjectDNA [![GitHub Stars](https://img.shields.io/github/stars/nazeeh111/ObjectDNA?style=social)](https://github.com/nazeeh111/ObjectDNA)
+
+<https://github.com/nazeeh111/ObjectDNA>
+
+A local MIT-licensed workbench that fits editable CAD to prealigned scans of supported brackets, enclosures and drilled blocks, with learned parameter proposals, explicit uncertainty and analytic STEP or CadQuery export.
+
+**Key Features**
+
+-   Fits parametric models to prealigned point clouds of supported part families
+-   Shows learned parameter proposals with explicit uncertainty
+-   Exports analytic STEP or CadQuery models
+
 #### Kenzap Nesting [![GitHub Stars](https://img.shields.io/github/stars/kenzap/nesting-app?style=social)](https://github.com/kenzap/nesting-app)
 
 <https://github.com/kenzap/nesting-app>

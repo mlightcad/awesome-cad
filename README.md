@@ -702,6 +702,21 @@ A Python CLI and MCP server that converts an STL mesh of a simple mechanical par
 -   MCP server (`mesh2cad mcp`) plus a CLI (`convert`, `params`, `edit`)
 -   MIT license, published on PyPI as `mesh2cad`
 
+#### bim2data [![GitHub Stars](https://img.shields.io/github/stars/constructelligence-lab/bim2data?style=social)](https://github.com/constructelligence-lab/bim2data)
+
+<https://github.com/constructelligence-lab/bim2data>
+
+A free, offline Python tool and command-line program that **converts IFC models and DXF/DWG drawings into tables and data**: Excel, CSV, JSON Lines, SQLite, GLB and SVG, plus quantity take-off and model checks.
+
+**Key Features**
+
+-   Reads IFC (2x3, 4, 4.3 and IFC5/IFCX) and DXF/DWG drawings, singly or as a folder
+-   Writes Excel, CSV, JSON Lines, SQLite, a GLB 3D model, an SVG plan, BCF issues and an HTML report
+-   Quantity take-off, door/window/room schedules, model checks, and a diff between two versions of a model
+-   DXF is read directly; DWG needs the free ODA File Converter or LibreDWG installed
+-   MCP server so AI assistants can query the converted data
+-   MIT license; Python 3.9+, runs offline
+
 ## 🧰 CAD Libraries & Kernels
 
 ### Geometry & Modeling Kernels

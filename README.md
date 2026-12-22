@@ -360,6 +360,22 @@ A free, open-source (GPL-3.0) **parametric 3D CAD application that runs entirely
 -   Documents stay on your machine, with optional Google Drive sync; also works offline
 -   Works with AI agents through a built-in MCP server (when self-hosted)
 
+#### Thingport Studio [![GitHub Stars](https://img.shields.io/github/stars/Thingport/Thingport?style=social)](https://github.com/Thingport/Thingport)
+
+<https://github.com/Thingport/Thingport>  
+Studio guide: <https://github.com/Thingport/Thingport/blob/main/docs/guides/studio.md>
+
+A **parametric, browser-based CAD editor for 3D-printable parts**, built into Thingport, an open-source (AGPL-3.0) self-hosted library for 3D print models. Geometry is mesh-based (Manifold), not B-Rep.
+
+**Key Features**
+
+-   Editable feature tree with named parameters and formulas; changing a dimension updates everything built from it
+-   Sketches with extrude, revolve, loft and sweep, plus fillet, chamfer, shell, tapped holes, patterns, text and booleans
+-   STL, 3MF, STEP, OBJ and GLB import (converted to mesh); STL and multi-plate, multi-color 3MF export
+-   Print checks for overhangs, thin walls and bed fit, and print settings saved in the 3MF
+-   Designs parts from a text prompt with a local or cloud AI model, or through a built-in MCP server; every step stays editable
+-   Runs on your own server with Docker; no proprietary CAD application needed
+
 ## 🧑‍💻 Code-Driven / Scriptable CAD
 
 Design CAD models using **code instead of GUI interactions** — ideal for **reproducible, parametric, automated, and version-controlled** workflows.

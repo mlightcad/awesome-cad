@@ -604,6 +604,19 @@ A .NET library for reading, writing, and manipulating DXF and DWG files without 
 -   No AutoCAD dependency
 -   Open-source (MIT license), suitable for automation and CAD tooling
 
+#### acadrust [![GitHub Stars](https://img.shields.io/github/stars/Archee-Studio/acadrust?style=social)](https://github.com/Archee-Studio/acadrust)
+
+<https://github.com/Archee-Studio/acadrust>
+
+A pure-Rust crate for **reading, writing, inspecting, and manipulating DXF and DWG files** without external CAD dependencies.
+
+**Key Features**
+
+-   Pure-Rust API published on crates.io and docs.rs
+-   Read and write DXF and DWG CAD files
+-   Programmatic entity, layer, table, and block inspection
+-   No AutoCAD or C++ binary dependency
+
 #### libdxfrw [![GitHub Stars](https://img.shields.io/github/stars/LibreCAD/libdxfrw?style=social)](https://github.com/LibreCAD/libdxfrw)
 
 <https://github.com/LibreCAD/libdxfrw>

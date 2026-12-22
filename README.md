@@ -1056,6 +1056,19 @@ An open-source (GPL-3.0-or-later) **electronics CAD suite for PCB design** writt
 -   Native Rust autorouter for selected nets
 -   Windows, macOS (Apple silicon) and Linux; works offline and needs no KiCad install
 
+#### Five-Standard Flange DXF Converter [![GitHub Stars](https://img.shields.io/github/stars/ltt2003m-hash/five-standard-flange-dxf-converter?style=social)](https://github.com/ltt2003m-hash/five-standard-flange-dxf-converter)
+
+<https://github.com/ltt2003m-hash/five-standard-flange-dxf-converter>
+
+Zero-dependency Python library, CLI (`flange-dxf`), and browser CAD generator covering 60 verified DN25–DN300 piping flange specifications across HG/T 20592, EN 1092-1, ANSI/ASME B16.5, JIS B2220, and GOST 33259-2015 with strict 1:1 mm AutoCAD R12 (`AC1009`) DXF export.
+
+**Key Features**
+
+-   Caliper reverse-lookup (`OD`, `PCD`, bolt count, hole diameter) across 60 DN25–DN300 flange records and 5 international standards
+-   Strict AutoCAD R12 (`AC1009`) ASCII `.dxf` output (`$MEASUREMENT = 1`, `$LUNITS = 2`) tested with AutoCAD, FreeCAD, SolidWorks, and LibreCAD
+-   Single-standard and 5-standard concentric overlay DXF generation to prevent cross-standard bolt-circle and OD fit-up errors
+-   MIT-licensed standalone Python package (`pyproject.toml` + `pytest` CI) and static browser generator requiring no local CAD install
+
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

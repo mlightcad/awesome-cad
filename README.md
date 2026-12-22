@@ -460,6 +460,20 @@ A **parametric CAD where the model is code**, written in D and built on OpenCasc
 -   STEP / STL / 3MF export and 2D drawings
 -   MCP server: AI agents work in the same window you use, and you can work alongside them
 
+#### Silex [![GitHub Stars](https://img.shields.io/github/stars/silex3d/silex?style=social)](https://github.com/silex3d/silex)
+
+<https://github.com/silex3d/silex>
+
+A **zero-dependency 3D modeling engine written in Rust**: short scripts produce game-ready GLB models, CAD STEP solids or path-traced renders. Single small binary, also compiles to WebAssembly.
+
+**Key Features**
+
+-   Script-based modeling: booleans, sweeps, lathe, text, patterns
+-   STEP (B-Rep) / GLB / 3MF / STL export
+-   Mesh and scan to CAD reconstruction (planes, cylinders, cones, spheres, tori, NURBS)
+-   Procedural PBR materials and a built-in CPU path tracer
+-   MCP server so AI agents can model, preview and export directly
+
 ## 🤖 AI-Assisted Design & Agents
 
 Projects related to **CAD MCP servers, AI agents, agent skills, and harness plugins** have moved to a dedicated list:

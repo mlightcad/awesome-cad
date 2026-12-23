@@ -1056,6 +1056,20 @@ An open-source (GPL-3.0-or-later) **electronics CAD suite for PCB design** writt
 -   Native Rust autorouter for selected nets
 -   Windows, macOS (Apple silicon) and Linux; works offline and needs no KiCad install
 
+#### Argent [![GitHub Stars](https://img.shields.io/github/stars/TankTopGorilla/Argent?style=social)](https://github.com/TankTopGorilla/Argent)
+
+<https://github.com/TankTopGorilla/Argent>
+
+An open-source (MIT) offline desktop and CLI tool for **true-geometry 3D tube and profile nesting** for laser cutting, built on Open CASCADE 8.0.1 and .NET 10.
+
+**Key Features**
+
+-   Reads STEP and IGES directly (including multi-body weldment assembly splitting) across square/rectangular tubes, round coped pipes, U/C channels, L angles, and I/H beams
+-   Measures true 3D cross-sections, 45° miter ends, and 360° curved saddle/fishmouth copes instead of bounding boxes
+-   Common-cut and axial roll optimization, clamp deadzone recovery, and reusable remnant stock rack tracking
+-   Exports pairwise collision-verified (`0 mm³` interference) per-stock CAM STEP files plus HTML shop reports, printable labels, and CSV cut lists
+-   100% offline Windows x64 WPF app (English / Turkish UI) and scriptable CLI backed by 1,213 automated tests
+
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

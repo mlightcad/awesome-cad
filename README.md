@@ -1056,6 +1056,19 @@ An open-source (GPL-3.0-or-later) **electronics CAD suite for PCB design** writt
 -   Native Rust autorouter for selected nets
 -   Windows, macOS (Apple silicon) and Linux; works offline and needs no KiCad install
 
+#### Mesh Repair MCP [![GitHub Stars](https://img.shields.io/github/stars/alphadl/mesh-repair-mcp?style=social)](https://github.com/alphadl/mesh-repair-mcp)
+
+<https://github.com/alphadl/mesh-repair-mcp>
+
+An MIT-licensed Python CLI and MCP server for checking triangle meshes exported from CAD. It works on STL files without a local CAD installation and leaves the source B-Rep unchanged.
+
+**Key Features**
+
+-   Checks through-hole diameters, positions and center distances against drawing tolerances
+-   Detects open boundaries, non-manifold edges and duplicate triangles
+-   Repairs a copy and reopens the saved mesh for verification
+-   Produces JSON results for automated checks on Linux, macOS and Windows
+
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

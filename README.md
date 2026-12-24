@@ -460,6 +460,19 @@ A **parametric CAD where the model is code**, written in D and built on OpenCasc
 -   STEP / STL / 3MF export and 2D drawings
 -   MCP server: AI agents work in the same window you use, and you can work alongside them
 
+#### signage-spec-kit [![GitHub Stars](https://img.shields.io/github/stars/haloforgesigns-coder/signage-spec-kit?style=social)](https://github.com/haloforgesigns-coder/signage-spec-kit)
+
+<https://github.com/haloforgesigns-coder/signage-spec-kit>
+
+MIT-licensed Python & JavaScript **architectural signage specification toolkit** with a parametric DXF blade-sign flange assembly generator and viewing-distance letter-height calculator.
+
+**Key Features**
+
+-   Parametric 1:1 mm AutoCAD R12 DXF, OBJ, and STL blade-sign flange assembly generator
+-   Viewing-distance and street-speed letter-height calculator in Python and JavaScript
+-   Configurable mounting clearances, flange dimensions, and geometry tolerances
+-   MIT-licensed specification scripts with zero heavy CAD kernel dependencies
+
 ## 🤖 AI-Assisted Design & Agents
 
 Projects related to **CAD MCP servers, AI agents, agent skills, and harness plugins** have moved to a dedicated list:

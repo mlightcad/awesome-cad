@@ -1056,6 +1056,21 @@ An open-source (GPL-3.0-or-later) **electronics CAD suite for PCB design** writt
 -   Native Rust autorouter for selected nets
 -   Windows, macOS (Apple silicon) and Linux; works offline and needs no KiCad install
 
+#### worldir [![GitHub Stars](https://img.shields.io/github/stars/darg-labs/worldir?style=social)](https://github.com/darg-labs/worldir)
+
+<https://github.com/darg-labs/worldir>
+
+A Rust command-line compiler that reads a **STEP assembly** into a typed engineering IR (holes and shafts, fits, fastener stacks, assembly structure) and derives screw-by-screw assembly operations, robot-cell requirements and manufacturability findings for **robotic assembly**, each citing the IR entities it came from.
+
+**Key Features**
+
+-   Reads STEP AP214 and AP242 for geometry and assembly structure; no proprietary CAD application or solid kernel needed (tolerances, PMI and materials are not read)
+-   Identifies ISO metric fasteners and ISO 15 bearings to their catalogue size; other standard parts need a user-supplied identities table
+-   Derives screw operations (axis, depth, grip, tool) and what a robot cell must provide (reach, repeatability, SCARA or 6-axis); no collision, reachability or grasp checks
+-   Measured on two open-source 3D printers with every part name stripped: 435 of 437 labelled standard parts identified on Voron 2.4 and 63 of 65 on Voron Trident
+-   JSON output on every command and a read-only MCP server for AI agents
+-   MIT OR Apache-2.0; installs with `cargo install`
+
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

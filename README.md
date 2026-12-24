@@ -976,6 +976,20 @@ A sparse volumetric representation library.
 -   CAD ↔ VFX pipelines
 -   Extremely scalable
 
+#### Crater [![GitHub Stars](https://img.shields.io/github/stars/UverseLabs/crater?style=social)](https://github.com/UverseLabs/crater)
+
+<https://github.com/UverseLabs/crater>
+
+A fast triangle-mesh geometry library in Rust that runs on the CPU, the GPU and in the browser. Mesh only, no B-Rep.
+
+**Key Features**
+
+-   Mesh booleans with exact predicates; closed inputs that do not cross themselves give closed results
+-   Repair, simplification, offsets, slicing and distance queries
+-   Vulkan, Metal, Direct3D 12 and WebGPU, with no CUDA required
+-   Reads and writes STL, OBJ and PLY
+-   Free browser editor, MIT licensed
+
 ## 🛠 Specialized CAD Tools
 
 #### OpenVSP [![GitHub Stars](https://img.shields.io/github/stars/OpenVSP/OpenVSP?style=social)](https://github.com/OpenVSP/OpenVSP)

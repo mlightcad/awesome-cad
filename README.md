@@ -1056,6 +1056,22 @@ An open-source (GPL-3.0-or-later) **electronics CAD suite for PCB design** writt
 -   Native Rust autorouter for selected nets
 -   Windows, macOS (Apple silicon) and Linux; works offline and needs no KiCad install
 
+#### EasyPDM [![GitHub Stars](https://img.shields.io/github/stars/pawelcel/EasyPDM?style=social)](https://github.com/pawelcel/EasyPDM)
+
+<https://github.com/pawelcel/EasyPDM>  
+Website: <https://easypdm.celmer.info>
+
+An open-source (MIT), self-hosted **product data management (PDM) server for CAD files**, made for small engineering teams and used from the browser and from CAD add-ons.
+
+**Key Features**
+
+-   Part numbers, revisions, release statuses, locks and change history for parts and assemblies
+-   Multi-level BOM with CSV export
+-   Add-ons for SolidWorks, FreeCAD, SolidCraft and MitCad upload and download whole assemblies
+-   Drawing title blocks filled in from the item's data
+-   3D preview of GLB and STL models in the browser
+-   Runs on Windows, Linux or Docker with PostgreSQL
+
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

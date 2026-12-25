@@ -360,6 +360,20 @@ A free, open-source (GPL-3.0) **parametric 3D CAD application that runs entirely
 -   Documents stay on your machine, with optional Google Drive sync; also works offline
 -   Works with AI agents through a built-in MCP server (when self-hosted)
 
+#### Sculta Studio
+
+<https://sculta.org/>  
+MCP Server & Setup Guide: <https://sculta.org/guides/sculta-mcp-setup/>
+
+A browser-based **parametric 3D CAD workbench** powered by the open-source (GPL-3.0) pure-Rust `sculta-3d` modeling engine compiled to WebAssembly, with free local editing, STL mesh repair, and a hosted Streamable HTTP MCP server for AI agents.
+
+**Key Features**
+
+-   Runs the pure-Rust `sculta-3d` CAD kernel directly in the browser via WebAssembly (no install or sign-up required for local editing)
+-   Parametric solid modeling: primitives, extrude, revolve, loft, sweep, shell, booleans, fillets, chamfers, and SVG/text geometry
+-   Client-side STL inspection and repair with watertight STL, 3MF, GLB, and STEP exports
+-   Remote Streamable HTTP MCP server (`https://sculta.org/mcp`) enabling Claude, Cursor, and Codex to generate watertight CAD parts with browser preview links
+
 ## 🧑‍💻 Code-Driven / Scriptable CAD
 
 Design CAD models using **code instead of GUI interactions** — ideal for **reproducible, parametric, automated, and version-controlled** workflows.

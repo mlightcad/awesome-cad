@@ -1056,6 +1056,20 @@ An open-source (GPL-3.0-or-later) **electronics CAD suite for PCB design** writt
 -   Native Rust autorouter for selected nets
 -   Windows, macOS (Apple silicon) and Linux; works offline and needs no KiCad install
 
+#### PCB Fit Check [![GitHub Stars](https://img.shields.io/github/stars/tenthdrills/pcb-fit-check?style=social)](https://github.com/tenthdrills/pcb-fit-check)
+
+<https://github.com/tenthdrills/pcb-fit-check>
+
+An open-source (MIT) **browser tool that checks whether a circuit board fits its enclosure**. It reads the board as STEP and the case as STEP or STL, and runs client-side with no file uploads.
+
+**Key Features**
+
+-   Lists every clash between a board part and the case with its depth in mm, and every gap under a set limit
+-   Compares the tessellated solids (facets 0.02 mm fine), not bounding boxes; depths agree with exact OpenCASCADE solids within 0.02 mm on 85 of 86 test positions
+-   Lines the board up in the case by matching mounting holes to posts and connectors to openings, and says when its position is a guess
+-   Leaves room for the mating plug and the start of its cable at USB, HDMI, RJ45, DC barrel and 3.5 mm audio sockets
+-   Static site with no build step, built on occt-import-js (OpenCASCADE as WebAssembly), Manifold and three.js; tested in desktop Chrome only
+
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

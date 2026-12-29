@@ -1056,6 +1056,19 @@ An open-source (GPL-3.0-or-later) **electronics CAD suite for PCB design** writt
 -   Native Rust autorouter for selected nets
 -   Windows, macOS (Apple silicon) and Linux; works offline and needs no KiCad install
 
+#### dxf-preflight [![GitHub Stars](https://img.shields.io/github/stars/1Elona/dxf-preflight?style=social)](https://github.com/1Elona/dxf-preflight)
+
+<https://github.com/1Elona/dxf-preflight>
+
+An open-source (MIT) Python command-line linter for **2D ASCII DXF preflight checks** before laser cutting, CNC routing, plasma, or waterjet nesting. Runs standalone with zero third-party dependencies and no CAD install required.
+
+**Key Features**
+
+-   Detects open contours, micro-gaps, exact and reversed duplicate segments/circles/arcs, zero-length entities, non-planar Z/extrusion tilt, unexploded `INSERT` blocks, and missing `$INSUNITS`
+-   Pure Python 3.9+ standard-library ASCII DXF parser covering `LINE`, `LWPOLYLINE`, legacy 2D/3D `POLYLINE`, `ARC`, `CIRCLE`, `SPLINE`, `INSERT`, and `TEXT`/`MTEXT` with OCS-to-WCS transforms
+-   Deterministic `text`, `json`, and `markdown` outputs with `--strict` and `--ignore-layer` flags and CI-friendly exit codes (`0`/`1`/`2`)
+-   Cross-platform (Windows, macOS, Linux); works fully offline
+
 ## 📊 CAD Datasets
 
 CAD datasets organized by **representation and supervision type**, covering **mesh-based geometry**, **parametric / B-Rep CAD**, and **language-guided (Text-to-CAD)** datasets.

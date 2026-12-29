@@ -1041,6 +1041,21 @@ An open-source (Apache-2.0) desktop app for **2D nesting of DXF parts** on sheet
 -   Common-line cutting and engraving layers
 -   Built for CNC, laser and plasma
 
+#### SmartNestPro [![GitHub Stars](https://img.shields.io/github/stars/ubden/smartnestpro?style=social)](https://github.com/ubden/smartnestpro)
+
+<https://github.com/ubden/smartnestpro>
+
+An open-source (GPL-3.0) desktop app for **nesting and cutting preparation** of sheet metal, panels, fabric and leather. It reads finished part drawings, needs no other CAD application and runs on Windows, macOS and Linux.
+
+**Key Features**
+
+-   Imports DXF, SVG and vector PDF; DWG import is in beta
+-   Nests parts inside holes, on remnants, irregular sheets and sheets with defects
+-   Repairs open ends and duplicate lines, and asks to confirm the real size
+-   Technical drawings, labels, cutting lists and quotes
+-   Toolpaths with kerf, leads and simulation; LinuxCNC, GRBL and ISO G-code (posts not yet tried on real machines)
+-   Browser demo that processes files locally
+
 #### Kelvin [![GitHub Stars](https://img.shields.io/github/stars/hridaya423/kelvin?style=social)](https://github.com/hridaya423/kelvin)
 
 <https://github.com/hridaya423/kelvin>

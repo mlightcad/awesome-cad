@@ -460,6 +460,20 @@ A **parametric CAD where the model is code**, written in D and built on OpenCasc
 -   STEP / STL / 3MF export and 2D drawings
 -   MCP server: AI agents work in the same window you use, and you can work alongside them
 
+#### 3dbuilds [![GitHub Stars](https://img.shields.io/github/stars/3dbuilds/3dbuilds?style=social)](https://github.com/3dbuilds/3dbuilds)
+
+<https://github.com/3dbuilds/3dbuilds>
+
+The open-source (MIT) core of 3dbuilds.io: parametric part generators and a browser CAD worker built on Replicad and OpenCascade WASM.
+
+**Key Features**
+
+-   Parametric generators as plain JavaScript modules with typed parameters
+-   Size validation that catches unprintable or impossible inputs before building
+-   Runs in a Web Worker; geometry is built locally in the browser
+-   STL and STEP export, STEP import
+-   Includes Gridfinity bin and baseplate generators
+
 ## 🤖 AI-Assisted Design & Agents
 
 Projects related to **CAD MCP servers, AI agents, agent skills, and harness plugins** have moved to a dedicated list:

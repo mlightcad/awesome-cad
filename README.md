@@ -300,6 +300,20 @@ An offline, open-source (Apache-2.0) **shape-based 3D modeler in the style of Ti
 -   Imports STL, OBJ, GLB/glTF, 3MF, and PLY; exports STL, 3MF, OBJ, and GLB
 -   Cross-platform desktop (Windows, macOS, Linux) built on Electron and Three.js; no account or cloud required
 
+#### OpenConstructionDesign [![GitHub Stars](https://img.shields.io/github/stars/datadrivenconstruction/OpenConstructionDesign?style=social)](https://github.com/datadrivenconstruction/OpenConstructionDesign)
+
+<https://github.com/datadrivenconstruction/OpenConstructionDesign>
+
+An open-source **CAD-BIM editor** for buildings, written in Rust.
+
+**Key Features**
+
+-   Walls, floors, roofs, stairs, doors, windows, structure, ducts and pipes
+-   IFC2x3, IFC4 and IFC4.3 import and export
+-   Opens DWG and DXF
+-   AI assistant, MCP server and Lua scripts
+-   Windows, macOS (beta) and Linux; AGPL-3.0
+
 ### Web-Based 3D CAD
 
 #### jsketcher [![GitHub Stars](https://img.shields.io/github/stars/xibyte/jsketcher?style=social)](https://github.com/xibyte/jsketcher)

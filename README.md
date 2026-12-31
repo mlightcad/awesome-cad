@@ -506,6 +506,38 @@ A **declarative CAD/solid modeling Haskell library**, based on the OpenCascade k
 -   Purely functional API
 -   [Browser-based playground](https://doscienceto.it/waterpark/)
 
+#### ImplicitCAD [![GitHub Stars](https://img.shields.io/github/stars/Haskell-Things/ImplicitCAD?style=social)](https://github.com/Haskell-Things/ImplicitCAD)
+
+<https://github.com/Haskell-Things/ImplicitCAD>
+
+Website: <https://implicitcad.org/>
+
+An open-source (AGPL-3.0) **programmatic CAD system written in Haskell**, with its own implicit-function CAD kernel. It can be used as a Haskell library, or via its own extended implementation of the OpenSCAD language.
+
+**Key Features**
+
+-   Pure Haskell CAD kernel
+-   CSG with rounded unions, intersections and differences
+-   Reads OpenSCAD-style files (ExtOpenSCAD)
+-   2D and 3D output: SVG, STL, OBJ and more
+-   G-code generation
+
+#### outprinted [![GitHub Stars](https://img.shields.io/github/stars/outprinted/outprinted?style=social)](https://github.com/outprinted/outprinted)
+
+<https://github.com/outprinted/outprinted>
+
+Website: <https://outprinted.com>
+
+An open-source (AGPL-3.0), local-first **parametric 3D CAD workbench and MCP server** built on OpenCascade (`build123d`) and OrcaSlicer. Coding agents write editable Python CAD projects that you inspect, tune with live sliders, check for printability, and slice locally.
+
+**Key Features**
+
+-   B-Rep solid modeling via OpenCascade (`build123d`) with plain Python files you can version in Git
+-   Cross-platform desktop app (macOS, Windows, Linux) and MCP server (`npx outprinted install`) with no external CAD install required
+-   Printability and geometry checks: watertightness, thin walls, overhangs, stability, and moving-assembly collisions
+-   Built-in OrcaSlicer slicing with layer preview, presets for Bambu Lab, Prusa, Voron, Creality, Anycubic and Elegoo printers, and direct Bambu Lab printing
+-   Export to STEP, 3MF, STL, GLB, and dimensioned SVG drawings; import STEP, IGES, BREP, STL, 3MF, and KiCad boards
+
 ## 🤖 AI-Assisted Design & Agents
 
 Projects related to **CAD MCP servers, AI agents, agent skills, and harness plugins** have moved to a dedicated list:

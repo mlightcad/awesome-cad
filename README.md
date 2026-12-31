@@ -638,6 +638,19 @@ Free DWG/DXF viewer that keeps the drawing on the reader's device: the file is d
 -   Vector PDF export on A4 to A0 sheets, fitted or at a fixed scale, written without a PDF library
 -   GPL-3.0, English and Polish, deploys as static files
 
+#### Muestro [![GitHub Stars](https://img.shields.io/github/stars/nuance-dev/muestro?style=social)](https://github.com/nuance-dev/muestro)
+
+<https://github.com/nuance-dev/muestro>
+
+An open-source (MIT) viewer for CAD and many other files, in the browser and as an app for macOS, Windows and Linux. It shows drawings and models and does not edit them.
+
+**Key Features**
+
+-   DXF, DWG, DGN and DWF drawings
+-   STEP, IGES, BREP, ACIS, Parasolid and JT solids
+-   IFC, gbXML and CityGML buildings
+-   Files are read on the device, without an upload or an account
+
 ## 📐 DXF / DWG Parsers & Libraries
 
 #### LibreDWG [![GitHub Stars](https://img.shields.io/github/stars/LibreDWG/libredwg?style=social)](https://github.com/LibreDWG/libredwg)

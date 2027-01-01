@@ -638,6 +638,19 @@ Free DWG/DXF viewer that keeps the drawing on the reader's device: the file is d
 -   Vector PDF export on A4 to A0 sheets, fitted or at a fixed scale, written without a PDF library
 -   GPL-3.0, English and Polish, deploys as static files
 
+#### Squaremetry Local CAD Viewer [![GitHub Stars](https://img.shields.io/github/stars/Squaremetry/local-cad-viewer?style=social)](https://github.com/Squaremetry/local-cad-viewer)
+
+<https://github.com/Squaremetry/local-cad-viewer>
+
+Zero-dependency TypeScript client-side parsers, Canvas 2D/3D renderers, and pure vector SVG/PDF 1.4 exporters for CAD, BIM, and 3D scan files.
+
+**Key Features**
+
+-   Client-side DXF, DWG headers, IFC, OBJ, STL, PLY, GLB 2.0, and E57 parsing with zero runtime dependencies
+-   2D Canvas rendering with layer visibility, pan/zoom, and interactive measurement
+-   Pure vector SVG and PDF 1.4 export generated locally without external PDF libraries
+-   MIT licensed, works in both browsers and Node.js
+
 ## 📐 DXF / DWG Parsers & Libraries
 
 #### LibreDWG [![GitHub Stars](https://img.shields.io/github/stars/LibreDWG/libredwg?style=social)](https://github.com/LibreDWG/libredwg)

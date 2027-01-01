@@ -683,6 +683,20 @@ A .NET library for reading, writing, and manipulating DXF and DWG files without 
 -   No AutoCAD dependency
 -   Open-source (MIT license), suitable for automation and CAD tooling
 
+#### Cadaver [![GitHub Stars](https://img.shields.io/github/stars/Archee-Studio/cadaver?style=social)](https://github.com/Archee-Studio/cadaver)
+
+<https://github.com/Archee-Studio/cadaver>
+
+A headless command-line program, written in Blood, for **reading, editing, and rendering DWG and DXF files**. Research preview.
+
+**Key Features**
+
+-   Read DWG (R10 to R2018) and DXF (R12 to R2018)
+-   Edit drawings and convert between DWG and DXF versions
+-   Render drawings to PNG without opening a window
+-   No AutoCAD dependency
+-   Open-source (MPL-2.0 license), for macOS and Linux
+
 #### libdxfrw [![GitHub Stars](https://img.shields.io/github/stars/LibreCAD/libdxfrw?style=social)](https://github.com/LibreCAD/libdxfrw)
 
 <https://github.com/LibreCAD/libdxfrw>

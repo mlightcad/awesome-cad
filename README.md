@@ -1213,6 +1213,19 @@ A dataset pairing natural language descriptions with 3D shapes.
 -   Useful for multimodal pretraining
 -   Not parametric CAD
 
+#### 3D-Printed Wall Shadow Lamp Specs & Fit Coupons [![GitHub Stars](https://img.shields.io/github/stars/forestelf/3d-printed-wall-shadow-lamp-specs?style=social)](https://github.com/forestelf/3d-printed-wall-shadow-lamp-specs)
+
+<https://github.com/forestelf/3d-printed-wall-shadow-lamp-specs>
+
+An open-source (MIT) benchmark pack of watertight `.3mf` FDM tolerance-calibration meshes paired with machine-readable JSON datasets for point-source wall-shadow optics and low-voltage hardware clearances.
+
+**Key Features**
+
+-   Three pre-centered `.3mf` calibration plates (`180 / 220 / 256 mm` beds) with verified vertex/triangle counts and SHA-256 manifests (`0.00 mm²` overhang, support-free)
+-   Stepped `2.02 / 2.06 / 2.10 mm` mating slots, `0.73%`-strain in-plane XY leaf-spring snap, `Ø10.14 mm` 3-rib tube collet, and `Ø4.40 mm` cord gauge meshes
+-   Machine-readable JSON specs (`optics-benchmarks.json`, `tolerance-coupons.json`, `dual-power-bom.json`) covering penumbra math and mutually exclusive Dual-Power: 5V USB Wired (smart-plug ready) or Cordless 3×AAA (rechargeable NiMH / alkaline) bounds
+-   Zero-dependency Node.js (`>= 18`) CI validator (`npm run validate`) verifying 3MF ZIP/XML geometry, bed bounding boxes, and physics equations with no proprietary CAD install required
+
 ### 📐 Parametric / B-Rep CAD Datasets
 
 Datasets that represent geometry as **procedural CAD programs**, **feature trees**, or **B-Rep solids**.  

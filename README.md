@@ -314,6 +314,19 @@ An open-source **CAD-BIM editor** for buildings, written in Rust.
 -   AI assistant, MCP server and Lua scripts
 -   Windows, macOS (beta) and Linux; AGPL-3.0
 
+#### VA3CAD [![GitHub Stars](https://img.shields.io/github/stars/ALEX2823612312/VA3CAD?style=social)](https://github.com/ALEX2823612312/VA3CAD)
+
+<https://github.com/ALEX2823612312/VA3CAD>
+
+A Windows desktop CAD editor for dimension-driven furniture and mechanical parts. Its built-in generators work offline without downloading an AI model.
+
+**Key Features**
+
+-   Editable parameters for shelving, cabinets, flanges, and other generated geometry
+-   STEP solid and STL mesh export
+-   Standalone built-in CAD workflow with optional Ollama assistance
+-   Portable Windows x64 preview with GPL-3.0-or-later source in the release
+
 ### Web-Based 3D CAD
 
 #### jsketcher [![GitHub Stars](https://img.shields.io/github/stars/xibyte/jsketcher?style=social)](https://github.com/xibyte/jsketcher)
